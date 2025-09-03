@@ -1,0 +1,3483 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Tue Jun 24 18:43:23 CST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Level">Level</td>
+<td class="Date">Date</td>
+<td class="Message">Message</td>
+<td class="MethodOfCaller">MethodOfCaller</td>
+<td class="FileOfCaller">FileOfCaller</td>
+<td class="LineOfCaller">LineOfCaller</td>
+</tr>
+
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:23,218</td>
+<td class="Message">properties search order:PROPERTIES-&gt;JVM-&gt;ENV-&gt;DEFAULT_SETTING</td>
+<td class="MethodOfCaller">sortPropertySourceDefaultOrder</td>
+<td class="FileOfCaller">SearchableProperties.java</td>
+<td class="LineOfCaller">197</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:23,288</td>
+<td class="Message">HV000001: Hibernate Validator 6.2.5.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">21</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:23,349</td>
+<td class="Message">Starting ThermalBootApplication using Java 1.8.0_452 on LHX with PID 35852 (F:\cursor_project\thermal_data_processor\thermal_data_processor_admin\thermal-boot\target\classes started by 李华宪 in F:\cursor_project\thermal_data_processor)</td>
+<td class="MethodOfCaller">logStarting</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:23,350</td>
+<td class="Message">The following 1 profile is active: &quot;dev&quot;</td>
+<td class="MethodOfCaller">logStartupProfileInfo</td>
+<td class="FileOfCaller">SpringApplication.java</td>
+<td class="LineOfCaller">638</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:24,660</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:24,661</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,303</td>
+<td class="Message">Multiple Spring Data modules found, entering strict repository configuration mode</td>
+<td class="MethodOfCaller">multipleStoresDetected</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">262</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,306</td>
+<td class="Message">Bootstrapping Spring Data Redis repositories in DEFAULT mode.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">132</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,437</td>
+<td class="Message">Finished Spring Data repository scanning in 114 ms. Found 0 Redis repository interfaces.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">201</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,661</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDeptMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDeptMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,661</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictItemMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictItemMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,661</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,661</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysFileMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysFileMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysLogMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysLogMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysOauthClientDetailsMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysOauthClientDetailsMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPublicParamMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPublicParamMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalAlarmRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalAlarmRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,662</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalControlUnitMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalControlUnitMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDataCleanMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDataCleanMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalInfraredCageAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalInfraredCageAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOcoupleAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOcoupleAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardInfraredCageZoneDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardInfraredCageZoneDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardThermocoupleDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardThermocoupleDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,664</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDocumentMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDocumentMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteInfraredCageZoneConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteInfraredCageZoneConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteThermocoupleDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteThermocoupleDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistoryIntervalMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistoryIntervalMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistorySwitchoverMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistorySwitchoverMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,665</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:25,666</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordRightMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordRightMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,773</td>
+<td class="Message">BeanFactory id=2e308733-16b2-3bcd-9ccd-917ac4b64b95</td>
+<td class="MethodOfCaller">setSerializationId</td>
+<td class="FileOfCaller">GenericScope.java</td>
+<td class="LineOfCaller">283</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,835</td>
+<td class="Message">Post-processing PropertySource instances</td>
+<td class="MethodOfCaller">postProcessBeanFactory</td>
+<td class="FileOfCaller">EnableEncryptablePropertiesBeanFactoryPostProcessor.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,836</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,836</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,836</td>
+<td class="Message">Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,838</td>
+<td class="Message">Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,839</td>
+<td class="Message">Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,840</td>
+<td class="Message">Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,840</td>
+<td class="Message">Converting PropertySource cachedrandom [org.springframework.cloud.util.random.CachedRandomPropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,840</td>
+<td class="Message">Converting PropertySource springCloudClientHostInfo [org.springframework.core.env.MapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,840</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,840</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:25,841</td>
+<td class="Message">Converting PropertySource openapi-config.yaml [org.springframework.core.env.CompositePropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,130</td>
+<td class="Message">Bean &#39;org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration&#39; of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,133</td>
+<td class="Message">Bean &#39;org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,134</td>
+<td class="Message">Bean &#39;loadBalancerClientsDefaultsMappingsProvider&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$538/1512759723] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,140</td>
+<td class="Message">Bean &#39;defaultsBindHandlerAdvisor&#39; of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,147</td>
+<td class="Message">Property Filter custom Bean not found with name &#39;encryptablePropertyFilter&#39;. Initializing Default Property Filter</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyFilter.java</td>
+<td class="LineOfCaller">45</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,153</td>
+<td class="Message">Property Resolver custom Bean not found with name &#39;encryptablePropertyResolver&#39;. Initializing Default Property Resolver</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyResolver.java</td>
+<td class="LineOfCaller">46</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,154</td>
+<td class="Message">Property Detector custom Bean not found with name &#39;encryptablePropertyDetector&#39;. Initializing Default Property Detector</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyDetector.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,169</td>
+<td class="Message">Bean &#39;dynamicDataSourceAutoConfiguration&#39; of type [com.szts.thermal.common.datasource.DynamicDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,174</td>
+<td class="Message">Bean &#39;dsProcessor&#39; of type [com.szts.thermal.common.datasource.config.LastParamDsProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:26,441</td>
+<td class="Message">UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used</td>
+<td class="MethodOfCaller">handleDeployment</td>
+<td class="FileOfCaller">Bootstrap.java</td>
+<td class="LineOfCaller">68</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,465</td>
+<td class="Message">Initializing Spring embedded WebApplicationContext</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,466</td>
+<td class="Message">Root WebApplicationContext: initialization completed in 2996 ms</td>
+<td class="MethodOfCaller">prepareWebApplicationContext</td>
+<td class="FileOfCaller">ServletWebServerApplicationContext.java</td>
+<td class="LineOfCaller">292</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,598</td>
+<td class="Message">mysql - Starting...</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">80</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,982</td>
+<td class="Message">mysql - Start completed.</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">82</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,983</td>
+<td class="Message">dynamic-datasource - add a datasource named [mysql] success</td>
+<td class="MethodOfCaller">addDataSource</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:26,984</td>
+<td class="Message">dynamic-datasource initial loaded [1] datasource,primary datasource named [mysql]</td>
+<td class="MethodOfCaller">afterPropertiesSet</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">241</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:27,957</td>
+<td class="Message">[Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].</td>
+<td class="MethodOfCaller">addInterceptors</td>
+<td class="FileOfCaller">SentinelWebMvcConfigurer.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:28,521</td>
+<td class="Message">mybatis plus join properties config complete</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:28,575</td>
+<td class="Message">mybatis plus join SqlInjector init</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:30,113</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyChannelFactory + InProcessChannelFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcChannelFactory</td>
+<td class="FileOfCaller">GrpcClientAutoConfiguration.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:32,470</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@64b20d9c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6fc3f1a7, org.springframework.security.oauth2.server.authorization.config.annotation.web.configurers.AuthorizationServerContextFilter@48f95f96, org.springframework.security.web.context.SecurityContextPersistenceFilter@3ef4a8fb, org.springframework.security.web.header.HeaderWriterFilter@14764fdd, org.springframework.security.web.authentication.logout.LogoutFilter@eef6e, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationServerMetadataEndpointFilter@308e465b, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationEndpointFilter@1e4bf55b, org.springframework.security.oauth2.server.authorization.web.OAuth2ClientAuthenticationFilter@2ced7cf, com.szts.thermal.auth.support.filter.PasswordDecoderFilter@7858d31d, com.szts.thermal.auth.support.filter.ValidateCodeFilter@32d0d7eb, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@3891db3a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@cbaabfb, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@44bd7f24, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7151dd9d, org.springframework.security.web.session.SessionManagementFilter@7e484bd, org.springframework.security.web.access.ExceptionTranslationFilter@25093079, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenEndpointFilter@7be85f15, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenIntrospectionEndpointFilter@68908be7, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenRevocationEndpointFilter@32eac39b, org.springframework.security.web.access.intercept.AuthorizationFilter@756030e2]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:32,516</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@456c53a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7916568d, org.springframework.security.web.context.SecurityContextPersistenceFilter@4687fee7, org.springframework.security.web.header.HeaderWriterFilter@376bae20, org.springframework.security.web.authentication.logout.LogoutFilter@69ee0861, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@524b1e41, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4a0fc665, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@207f7baa, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@58fadccb, org.springframework.security.web.session.SessionManagementFilter@37f0fb02, org.springframework.security.web.access.ExceptionTranslationFilter@30a79476, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@634d56eb]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:32,525</td>
+<td class="Message">Will secure Or [Ant [pattern=&#39;/actuator/**&#39;], Ant [pattern=&#39;/code/image&#39;], Ant [pattern=&#39;/css/**&#39;], Ant [pattern=&#39;/error&#39;]] with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@23a9400c, org.springframework.security.web.header.HeaderWriterFilter@2af1bf5a, org.springframework.security.web.csrf.CsrfFilter@12ebcdf6, org.springframework.security.web.authentication.logout.LogoutFilter@51eeae0a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1d77d9c6, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@793248d, org.springframework.security.web.access.ExceptionTranslationFilter@160d68b8, org.springframework.security.web.access.intercept.AuthorizationFilter@55589ef5]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:32,537</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4a937d43, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@10264cb0, org.springframework.security.web.context.SecurityContextPersistenceFilter@33efa7d4, org.springframework.security.web.header.HeaderWriterFilter@41ae9f11, org.springframework.security.web.authentication.logout.LogoutFilter@1e284d90, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@48e3017a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@fe337, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@356cb230, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@19877453, org.springframework.security.web.session.SessionManagementFilter@45a40353, org.springframework.security.web.access.ExceptionTranslationFilter@481f698f, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@54fbaa65]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:32,572</td>
+<td class="Message">WebSocketConfiguration registerWebSocketHandlers</td>
+<td class="MethodOfCaller">registerWebSocketHandlers</td>
+<td class="FileOfCaller">WebSocketConfiguration.java</td>
+<td class="LineOfCaller">28</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:33,821</td>
+<td class="Message">阿里云短信通道未配置,短信发送暂不可用</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">SmsClient.java</td>
+<td class="LineOfCaller">49</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:33,841</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyGrpcServerFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcServerFactory</td>
+<td class="FileOfCaller">GrpcServerFactoryAutoConfiguration.java</td>
+<td class="LineOfCaller">74</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,482</td>
+<td class="Message">Exposing 1 endpoint(s) beneath base path &#39;/actuator&#39;</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">EndpointLinksResolver.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,718</td>
+<td class="Message">starting server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">120</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,725</td>
+<td class="Message">XNIO version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Xnio.java</td>
+<td class="LineOfCaller">95</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,732</td>
+<td class="Message">XNIO NIO Implementation Version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">NioXnio.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,763</td>
+<td class="Message">JBoss Threads version 3.1.0.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,818</td>
+<td class="Message">Undertow started on port(s) 9099 (http) with context path &#39;/admin&#39;</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">UndertowWebServer.java</td>
+<td class="LineOfCaller">119</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,818</td>
+<td class="Message">Refreshing cached encryptable property sources on ServletWebServerInitializedEvent</td>
+<td class="MethodOfCaller">onApplicationEvent</td>
+<td class="FileOfCaller">RefreshScopeRefreshedEventListener.java</td>
+<td class="LineOfCaller">70</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,818</td>
+<td class="Message">Property Source systemProperties refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,819</td>
+<td class="Message">Property Source systemEnvironment refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,819</td>
+<td class="Message">Property Source random refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,819</td>
+<td class="Message">Property Source cachedrandom refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,819</td>
+<td class="Message">Property Source springCloudClientHostInfo refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,819</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Property Source openapi-config.yaml refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:34,820</td>
+<td class="Message">Converting PropertySource Management Server [org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextAutoConfiguration$SameManagementContextConfiguration$1] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,008</td>
+<td class="Message">Registered gRPC service: grpc.health.v1.Health, bean: grpcHealthService, class: io.grpc.protobuf.services.HealthServiceImpl</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,009</td>
+<td class="Message">Registered gRPC service: grpc.reflection.v1alpha.ServerReflection, bean: protoReflectionService, class: io.grpc.protobuf.services.ProtoReflectionService</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,185</td>
+<td class="Message">gRPC Server started, listening on address: *, port: 9098</td>
+<td class="MethodOfCaller">createAndStartGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">116</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,201</td>
+<td class="Message">Started ThermalBootApplication in 13.805 seconds (JVM running for 14.547)</td>
+<td class="MethodOfCaller">logStarted</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">61</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,980</td>
+<td class="Message">Initializing Spring DispatcherServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,980</td>
+<td class="Message">Initializing Servlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">525</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:43:35,985</td>
+<td class="Message">Completed initialization in 5 ms</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">547</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:43:39,518</td>
+<td class="Message">Redis health check failed</td>
+<td class="MethodOfCaller">logExceptionIfPresent</td>
+<td class="FileOfCaller">AbstractReactiveHealthIndicator.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+<tr><td class="Exception" colspan="6">org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to 39.105.143.94:16379
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1689)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1597)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1383)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1366)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedReactiveConnection(LettuceConnectionFactory.java:1117)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:509)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:103)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.publisher.MonoSupplier.call(MonoSupplier.java:86)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.publisher.FluxSubscribeOnCallable$CallableSubscribeOnSubscription.run(FluxSubscribeOnCallable.java:227)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:68)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:28)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.lang.Thread.run(Thread.java:750)
+<br />Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to 39.105.143.94:16379
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:330)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisClient.connect(RedisClient.java:216)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:115)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.Optional.orElseGet(Optional.java:267)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:115)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1595)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 15 common frames omitted
+io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: no further information: /39.105.143.94:16379
+java.net.ConnectException: Connection refused: no further information
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at sun.nio.ch.SocketChannelImpl.checkConnect(Native Method)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:716)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:776)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.lang.Thread.run(Thread.java:750)
+</td></tr>
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,595</td>
+<td class="Message">Completed gRPC server shutdown</td>
+<td class="MethodOfCaller">stopAndReleaseGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">160</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,598</td>
+<td class="Message">stopping server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">259</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,624</td>
+<td class="Message">Destroying Spring FrameworkServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,632</td>
+<td class="Message">Thread pool shut down successfully.</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">FlinkProcessService.java</td>
+<td class="LineOfCaller">113</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,797</td>
+<td class="Message">dynamic-datasource start closing ....</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">215</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,801</td>
+<td class="Message">mysql - Shutdown initiated...</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">350</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,807</td>
+<td class="Message">mysql - Shutdown completed.</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">352</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,807</td>
+<td class="Message">dynamic-datasource close the datasource named [mysql] success,</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DefaultDataSourceDestroyer.java</td>
+<td class="LineOfCaller">98</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:52,807</td>
+<td class="Message">dynamic-datasource all closed success,bye</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">219</td>
+</tr>
+</table>
+</body></html><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Tue Jun 24 18:47:57 CST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Level">Level</td>
+<td class="Date">Date</td>
+<td class="Message">Message</td>
+<td class="MethodOfCaller">MethodOfCaller</td>
+<td class="FileOfCaller">FileOfCaller</td>
+<td class="LineOfCaller">LineOfCaller</td>
+</tr>
+
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:57,571</td>
+<td class="Message">properties search order:PROPERTIES-&gt;JVM-&gt;ENV-&gt;DEFAULT_SETTING</td>
+<td class="MethodOfCaller">sortPropertySourceDefaultOrder</td>
+<td class="FileOfCaller">SearchableProperties.java</td>
+<td class="LineOfCaller">197</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:57,629</td>
+<td class="Message">HV000001: Hibernate Validator 6.2.5.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">21</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:57,683</td>
+<td class="Message">Starting ThermalBootApplication using Java 1.8.0_452 on LHX with PID 24988 (F:\cursor_project\thermal_data_processor\thermal_data_processor_admin\thermal-boot\target\classes started by 李华宪 in F:\cursor_project\thermal_data_processor)</td>
+<td class="MethodOfCaller">logStarting</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:57,684</td>
+<td class="Message">The following 1 profile is active: &quot;dev&quot;</td>
+<td class="MethodOfCaller">logStartupProfileInfo</td>
+<td class="FileOfCaller">SpringApplication.java</td>
+<td class="LineOfCaller">638</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:58,896</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:58,898</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,472</td>
+<td class="Message">Multiple Spring Data modules found, entering strict repository configuration mode</td>
+<td class="MethodOfCaller">multipleStoresDetected</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">262</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,475</td>
+<td class="Message">Bootstrapping Spring Data Redis repositories in DEFAULT mode.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">132</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,582</td>
+<td class="Message">Finished Spring Data repository scanning in 93 ms. Found 0 Redis repository interfaces.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">201</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDeptMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDeptMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictItemMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictItemMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysFileMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysFileMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysLogMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysLogMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysOauthClientDetailsMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysOauthClientDetailsMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,777</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPublicParamMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPublicParamMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,778</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalAlarmRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalAlarmRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalControlUnitMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalControlUnitMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDataCleanMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDataCleanMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalInfraredCageAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalInfraredCageAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOcoupleAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOcoupleAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,779</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardInfraredCageZoneDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardInfraredCageZoneDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardThermocoupleDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardThermocoupleDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDocumentMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDocumentMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteInfraredCageZoneConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteInfraredCageZoneConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteThermocoupleDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteThermocoupleDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,780</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistoryIntervalMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistoryIntervalMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,781</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistorySwitchoverMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistorySwitchoverMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,781</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,781</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:47:59,781</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordRightMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordRightMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,882</td>
+<td class="Message">BeanFactory id=2e308733-16b2-3bcd-9ccd-917ac4b64b95</td>
+<td class="MethodOfCaller">setSerializationId</td>
+<td class="FileOfCaller">GenericScope.java</td>
+<td class="LineOfCaller">283</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,942</td>
+<td class="Message">Post-processing PropertySource instances</td>
+<td class="MethodOfCaller">postProcessBeanFactory</td>
+<td class="FileOfCaller">EnableEncryptablePropertiesBeanFactoryPostProcessor.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,942</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,943</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,943</td>
+<td class="Message">Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,944</td>
+<td class="Message">Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,945</td>
+<td class="Message">Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,946</td>
+<td class="Message">Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,946</td>
+<td class="Message">Converting PropertySource cachedrandom [org.springframework.cloud.util.random.CachedRandomPropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,946</td>
+<td class="Message">Converting PropertySource springCloudClientHostInfo [org.springframework.core.env.MapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,946</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,946</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:47:59,947</td>
+<td class="Message">Converting PropertySource openapi-config.yaml [org.springframework.core.env.CompositePropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,242</td>
+<td class="Message">Bean &#39;org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration&#39; of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,244</td>
+<td class="Message">Bean &#39;org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,245</td>
+<td class="Message">Bean &#39;loadBalancerClientsDefaultsMappingsProvider&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$538/736888459] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,251</td>
+<td class="Message">Bean &#39;defaultsBindHandlerAdvisor&#39; of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,259</td>
+<td class="Message">Property Filter custom Bean not found with name &#39;encryptablePropertyFilter&#39;. Initializing Default Property Filter</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyFilter.java</td>
+<td class="LineOfCaller">45</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,265</td>
+<td class="Message">Property Resolver custom Bean not found with name &#39;encryptablePropertyResolver&#39;. Initializing Default Property Resolver</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyResolver.java</td>
+<td class="LineOfCaller">46</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,267</td>
+<td class="Message">Property Detector custom Bean not found with name &#39;encryptablePropertyDetector&#39;. Initializing Default Property Detector</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyDetector.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,283</td>
+<td class="Message">Bean &#39;dynamicDataSourceAutoConfiguration&#39; of type [com.szts.thermal.common.datasource.DynamicDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,290</td>
+<td class="Message">Bean &#39;dsProcessor&#39; of type [com.szts.thermal.common.datasource.config.LastParamDsProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:48:00,551</td>
+<td class="Message">UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used</td>
+<td class="MethodOfCaller">handleDeployment</td>
+<td class="FileOfCaller">Bootstrap.java</td>
+<td class="LineOfCaller">68</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,574</td>
+<td class="Message">Initializing Spring embedded WebApplicationContext</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,575</td>
+<td class="Message">Root WebApplicationContext: initialization completed in 2803 ms</td>
+<td class="MethodOfCaller">prepareWebApplicationContext</td>
+<td class="FileOfCaller">ServletWebServerApplicationContext.java</td>
+<td class="LineOfCaller">292</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,692</td>
+<td class="Message">mysql - Starting...</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">80</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,849</td>
+<td class="Message">mysql - Start completed.</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">82</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,850</td>
+<td class="Message">dynamic-datasource - add a datasource named [mysql] success</td>
+<td class="MethodOfCaller">addDataSource</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:00,851</td>
+<td class="Message">dynamic-datasource initial loaded [1] datasource,primary datasource named [mysql]</td>
+<td class="MethodOfCaller">afterPropertiesSet</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">241</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:01,830</td>
+<td class="Message">[Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].</td>
+<td class="MethodOfCaller">addInterceptors</td>
+<td class="FileOfCaller">SentinelWebMvcConfigurer.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:02,413</td>
+<td class="Message">mybatis plus join properties config complete</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:02,468</td>
+<td class="Message">mybatis plus join SqlInjector init</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:04,004</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyChannelFactory + InProcessChannelFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcChannelFactory</td>
+<td class="FileOfCaller">GrpcClientAutoConfiguration.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:06,201</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@93c66ef, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7e916dc2, org.springframework.security.oauth2.server.authorization.config.annotation.web.configurers.AuthorizationServerContextFilter@2027d56f, org.springframework.security.web.context.SecurityContextPersistenceFilter@495e1ad1, org.springframework.security.web.header.HeaderWriterFilter@1454339d, org.springframework.security.web.authentication.logout.LogoutFilter@3284de45, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationServerMetadataEndpointFilter@6662974a, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationEndpointFilter@1f3f0d25, org.springframework.security.oauth2.server.authorization.web.OAuth2ClientAuthenticationFilter@35b38986, com.szts.thermal.auth.support.filter.PasswordDecoderFilter@782e6b40, com.szts.thermal.auth.support.filter.ValidateCodeFilter@cae2a97, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@2ca464bb, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@238d27ef, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@57859e2c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1a18e68a, org.springframework.security.web.session.SessionManagementFilter@b0e6d4e, org.springframework.security.web.access.ExceptionTranslationFilter@738153d8, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenEndpointFilter@26d02dc6, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenIntrospectionEndpointFilter@491f3fb0, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenRevocationEndpointFilter@4a778943, org.springframework.security.web.access.intercept.AuthorizationFilter@1390a43a]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:06,244</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@723081a2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@481f698f, org.springframework.security.web.context.SecurityContextPersistenceFilter@5cf39df6, org.springframework.security.web.header.HeaderWriterFilter@2284058a, org.springframework.security.web.authentication.logout.LogoutFilter@511ad0dd, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6b888692, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@46ae897c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@44846c76, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@41ae9f11, org.springframework.security.web.session.SessionManagementFilter@5b11d0d8, org.springframework.security.web.access.ExceptionTranslationFilter@3705a85c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@76c2d002]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:06,253</td>
+<td class="Message">Will secure Or [Ant [pattern=&#39;/actuator/**&#39;], Ant [pattern=&#39;/code/image&#39;], Ant [pattern=&#39;/css/**&#39;], Ant [pattern=&#39;/error&#39;]] with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@72155315, org.springframework.security.web.header.HeaderWriterFilter@1dc28c66, org.springframework.security.web.csrf.CsrfFilter@1a5c0b8, org.springframework.security.web.authentication.logout.LogoutFilter@6e161cea, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7f97e963, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2cbae0f1, org.springframework.security.web.access.ExceptionTranslationFilter@2dc72c0c, org.springframework.security.web.access.intercept.AuthorizationFilter@27a23d87]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:06,265</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@15251cc2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7bdaf563, org.springframework.security.web.context.SecurityContextPersistenceFilter@18174bd9, org.springframework.security.web.header.HeaderWriterFilter@19877453, org.springframework.security.web.authentication.logout.LogoutFilter@9e092b5, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@6b3d3e57, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3af6d7a7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@18711946, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@53813f01, org.springframework.security.web.session.SessionManagementFilter@49bf5ec8, org.springframework.security.web.access.ExceptionTranslationFilter@10264cb0, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@1a865ebf]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:06,301</td>
+<td class="Message">WebSocketConfiguration registerWebSocketHandlers</td>
+<td class="MethodOfCaller">registerWebSocketHandlers</td>
+<td class="FileOfCaller">WebSocketConfiguration.java</td>
+<td class="LineOfCaller">28</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:48:07,550</td>
+<td class="Message">阿里云短信通道未配置,短信发送暂不可用</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">SmsClient.java</td>
+<td class="LineOfCaller">49</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:07,569</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyGrpcServerFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcServerFactory</td>
+<td class="FileOfCaller">GrpcServerFactoryAutoConfiguration.java</td>
+<td class="LineOfCaller">74</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,201</td>
+<td class="Message">Exposing 1 endpoint(s) beneath base path &#39;/actuator&#39;</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">EndpointLinksResolver.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,443</td>
+<td class="Message">starting server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">120</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,450</td>
+<td class="Message">XNIO version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Xnio.java</td>
+<td class="LineOfCaller">95</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,458</td>
+<td class="Message">XNIO NIO Implementation Version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">NioXnio.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,488</td>
+<td class="Message">JBoss Threads version 3.1.0.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,552</td>
+<td class="Message">Undertow started on port(s) 9099 (http) with context path &#39;/admin&#39;</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">UndertowWebServer.java</td>
+<td class="LineOfCaller">119</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,552</td>
+<td class="Message">Refreshing cached encryptable property sources on ServletWebServerInitializedEvent</td>
+<td class="MethodOfCaller">onApplicationEvent</td>
+<td class="FileOfCaller">RefreshScopeRefreshedEventListener.java</td>
+<td class="LineOfCaller">70</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,553</td>
+<td class="Message">Property Source systemProperties refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,553</td>
+<td class="Message">Property Source systemEnvironment refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,553</td>
+<td class="Message">Property Source random refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,554</td>
+<td class="Message">Property Source cachedrandom refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,554</td>
+<td class="Message">Property Source springCloudClientHostInfo refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,554</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,554</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,554</td>
+<td class="Message">Property Source openapi-config.yaml refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,555</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,555</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,555</td>
+<td class="Message">Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,555</td>
+<td class="Message">Converting PropertySource Management Server [org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextAutoConfiguration$SameManagementContextConfiguration$1] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,725</td>
+<td class="Message">Registered gRPC service: grpc.health.v1.Health, bean: grpcHealthService, class: io.grpc.protobuf.services.HealthServiceImpl</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,726</td>
+<td class="Message">Registered gRPC service: grpc.reflection.v1alpha.ServerReflection, bean: protoReflectionService, class: io.grpc.protobuf.services.ProtoReflectionService</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,903</td>
+<td class="Message">gRPC Server started, listening on address: *, port: 9098</td>
+<td class="MethodOfCaller">createAndStartGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">116</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:08,919</td>
+<td class="Message">Started ThermalBootApplication in 13.339 seconds (JVM running for 14.485)</td>
+<td class="MethodOfCaller">logStarted</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">61</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:09,525</td>
+<td class="Message">Initializing Spring DispatcherServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:09,526</td>
+<td class="Message">Initializing Servlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">525</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:48:09,529</td>
+<td class="Message">Completed initialization in 2 ms</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">547</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:48:10,367</td>
+<td class="Message">Redis health check failed</td>
+<td class="MethodOfCaller">logExceptionIfPresent</td>
+<td class="FileOfCaller">AbstractReactiveHealthIndicator.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+<tr><td class="Exception" colspan="6">org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to 127.0.0.1:6379
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1689)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1597)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1383)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1366)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedReactiveConnection(LettuceConnectionFactory.java:1117)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:509)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getReactiveConnection(LettuceConnectionFactory.java:103)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.publisher.MonoSupplier.call(MonoSupplier.java:86)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.publisher.FluxSubscribeOnCallable$CallableSubscribeOnSubscription.run(FluxSubscribeOnCallable.java:227)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:68)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at reactor.core.scheduler.SchedulerTask.call(SchedulerTask.java:28)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.lang.Thread.run(Thread.java:750)
+<br />Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to 127.0.0.1:6379
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:330)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.RedisClient.connect(RedisClient.java:216)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:115)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.util.Optional.orElseGet(Optional.java:267)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:115)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1595)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 15 common frames omitted
+<br />Caused by: io.lettuce.core.RedisCommandExecutionException: ERR Client sent AUTH, but no password is set
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:147)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.internal.ExceptionFactory.createExecutionException(ExceptionFactory.java:116)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.AsyncCommand.completeResult(AsyncCommand.java:120)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.AsyncCommand.complete(AsyncCommand.java:111)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.CommandWrapper.complete(CommandWrapper.java:63)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.CommandHandler.complete(CommandHandler.java:747)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.CommandHandler.decode(CommandHandler.java:682)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.lettuce.core.protocol.CommandHandler.channelRead(CommandHandler.java:599)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1410)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:919)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 1 common frames omitted
+</td></tr>
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,194</td>
+<td class="Message">Completed gRPC server shutdown</td>
+<td class="MethodOfCaller">stopAndReleaseGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">160</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,198</td>
+<td class="Message">stopping server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">259</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,227</td>
+<td class="Message">Destroying Spring FrameworkServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,243</td>
+<td class="Message">Thread pool shut down successfully.</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">FlinkProcessService.java</td>
+<td class="LineOfCaller">113</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,445</td>
+<td class="Message">dynamic-datasource start closing ....</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">215</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,453</td>
+<td class="Message">mysql - Shutdown initiated...</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">350</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,468</td>
+<td class="Message">mysql - Shutdown completed.</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">352</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,468</td>
+<td class="Message">dynamic-datasource close the datasource named [mysql] success,</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DefaultDataSourceDestroyer.java</td>
+<td class="LineOfCaller">98</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:12,468</td>
+<td class="Message">dynamic-datasource all closed success,bye</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">219</td>
+</tr>
+</table>
+</body></html><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Tue Jun 24 18:50:18 CST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Level">Level</td>
+<td class="Date">Date</td>
+<td class="Message">Message</td>
+<td class="MethodOfCaller">MethodOfCaller</td>
+<td class="FileOfCaller">FileOfCaller</td>
+<td class="LineOfCaller">LineOfCaller</td>
+</tr>
+
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:18,518</td>
+<td class="Message">properties search order:PROPERTIES-&gt;JVM-&gt;ENV-&gt;DEFAULT_SETTING</td>
+<td class="MethodOfCaller">sortPropertySourceDefaultOrder</td>
+<td class="FileOfCaller">SearchableProperties.java</td>
+<td class="LineOfCaller">197</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:18,573</td>
+<td class="Message">HV000001: Hibernate Validator 6.2.5.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">21</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:18,625</td>
+<td class="Message">Starting ThermalBootApplication using Java 1.8.0_452 on LHX with PID 16188 (F:\cursor_project\thermal_data_processor\thermal_data_processor_admin\thermal-boot\target\classes started by 李华宪 in F:\cursor_project\thermal_data_processor)</td>
+<td class="MethodOfCaller">logStarting</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:18,626</td>
+<td class="Message">The following 1 profile is active: &quot;dev&quot;</td>
+<td class="MethodOfCaller">logStartupProfileInfo</td>
+<td class="FileOfCaller">SpringApplication.java</td>
+<td class="LineOfCaller">638</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:19,832</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:19,833</td>
+<td class="Message">AutoProxyRegistrar was imported but no annotations were found having both &#39;mode&#39; and &#39;proxyTargetClass&#39; attributes of type AdviceMode and boolean respectively. This means that auto proxy creator registration and configuration may not have occurred as intended, and components may not be proxied as expected. Check to ensure that AutoProxyRegistrar has been @Import&#39;ed on the same class where these annotations are declared; otherwise remove the import of AutoProxyRegistrar altogether.</td>
+<td class="MethodOfCaller">registerBeanDefinitions</td>
+<td class="FileOfCaller">AutoProxyRegistrar.java</td>
+<td class="LineOfCaller">83</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,395</td>
+<td class="Message">Multiple Spring Data modules found, entering strict repository configuration mode</td>
+<td class="MethodOfCaller">multipleStoresDetected</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">262</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,397</td>
+<td class="Message">Bootstrapping Spring Data Redis repositories in DEFAULT mode.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">132</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,514</td>
+<td class="Message">Finished Spring Data repository scanning in 102 ms. Found 0 Redis repository interfaces.</td>
+<td class="MethodOfCaller">registerRepositoriesIn</td>
+<td class="FileOfCaller">RepositoryConfigurationDelegate.java</td>
+<td class="LineOfCaller">201</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,716</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDeptMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDeptMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,716</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictItemMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictItemMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,716</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysDictMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysDictMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,716</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysFileMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysFileMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysLogMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysLogMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysOauthClientDetailsMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysOauthClientDetailsMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysPublicParamMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysPublicParamMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysRoleMenuMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysRoleMenuMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,717</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserPostMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserPostMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;sysUserRoleMapper&#39; and &#39;com.szts.thermal.admin.mapper.SysUserRoleMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalAlarmRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalAlarmRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalControlUnitMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalControlUnitMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDataCleanMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDataCleanMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalInfraredCageAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalInfraredCageAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOcoupleAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOcoupleAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,718</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardInfraredCageZoneDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardInfraredCageZoneDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalOnboardThermocoupleDeviceMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalOnboardThermocoupleDeviceMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDeviceGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDeviceGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteDocumentMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteDocumentMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteGroupMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteGroupMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteInfraredCageZoneConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteInfraredCageZoneConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardAlarmConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardAlarmConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteOnboardDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteOnboardDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,719</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalSatelliteThermocoupleDataConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalSatelliteThermocoupleDataConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,720</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistoryIntervalMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistoryIntervalMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,720</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureHistorySwitchoverMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureHistorySwitchoverMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,721</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordConfigMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordConfigMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,721</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="warn odd">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:20,721</td>
+<td class="Message">Skipping MapperFactoryBean with name &#39;thermalTemperatureRecordRightMapper&#39; and &#39;com.szts.thermal.admin.mapper.ThermalTemperatureRecordRightMapper&#39; mapperInterface. Bean already defined with the same name!</td>
+<td class="MethodOfCaller">warn</td>
+<td class="FileOfCaller">Logger.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,820</td>
+<td class="Message">BeanFactory id=2e308733-16b2-3bcd-9ccd-917ac4b64b95</td>
+<td class="MethodOfCaller">setSerializationId</td>
+<td class="FileOfCaller">GenericScope.java</td>
+<td class="LineOfCaller">283</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,881</td>
+<td class="Message">Post-processing PropertySource instances</td>
+<td class="MethodOfCaller">postProcessBeanFactory</td>
+<td class="FileOfCaller">EnableEncryptablePropertiesBeanFactoryPostProcessor.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,881</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,882</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,882</td>
+<td class="Message">Skipping PropertySource servletContextInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,883</td>
+<td class="Message">Converting PropertySource systemProperties [org.springframework.core.env.PropertiesPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,884</td>
+<td class="Message">Converting PropertySource systemEnvironment [org.springframework.boot.env.SystemEnvironmentPropertySourceEnvironmentPostProcessor$OriginAwareSystemEnvironmentPropertySource] to EncryptableSystemEnvironmentPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,884</td>
+<td class="Message">Converting PropertySource random [org.springframework.boot.env.RandomValuePropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,885</td>
+<td class="Message">Converting PropertySource cachedrandom [org.springframework.cloud.util.random.CachedRandomPropertySource] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,885</td>
+<td class="Message">Converting PropertySource springCloudClientHostInfo [org.springframework.core.env.MapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,885</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,885</td>
+<td class="Message">Converting PropertySource Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; [org.springframework.boot.env.OriginTrackedMapPropertySource] to EncryptableMapPropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:20,885</td>
+<td class="Message">Converting PropertySource openapi-config.yaml [org.springframework.core.env.CompositePropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,186</td>
+<td class="Message">Bean &#39;org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration&#39; of type [org.springframework.cloud.commons.config.CommonsConfigAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,189</td>
+<td class="Message">Bean &#39;org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,190</td>
+<td class="Message">Bean &#39;loadBalancerClientsDefaultsMappingsProvider&#39; of type [org.springframework.cloud.client.loadbalancer.LoadBalancerDefaultMappingsProviderAutoConfiguration$$Lambda$538/2103044456] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,196</td>
+<td class="Message">Bean &#39;defaultsBindHandlerAdvisor&#39; of type [org.springframework.cloud.commons.config.DefaultsBindHandlerAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,206</td>
+<td class="Message">Property Filter custom Bean not found with name &#39;encryptablePropertyFilter&#39;. Initializing Default Property Filter</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyFilter.java</td>
+<td class="LineOfCaller">45</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,212</td>
+<td class="Message">Property Resolver custom Bean not found with name &#39;encryptablePropertyResolver&#39;. Initializing Default Property Resolver</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyResolver.java</td>
+<td class="LineOfCaller">46</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,214</td>
+<td class="Message">Property Detector custom Bean not found with name &#39;encryptablePropertyDetector&#39;. Initializing Default Property Detector</td>
+<td class="MethodOfCaller">lambda$new$2</td>
+<td class="FileOfCaller">DefaultLazyPropertyDetector.java</td>
+<td class="LineOfCaller">44</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,230</td>
+<td class="Message">Bean &#39;dynamicDataSourceAutoConfiguration&#39; of type [com.szts.thermal.common.datasource.DynamicDataSourceAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,235</td>
+<td class="Message">Bean &#39;dsProcessor&#39; of type [com.szts.thermal.common.datasource.config.LastParamDsProcessor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)</td>
+<td class="MethodOfCaller">postProcessAfterInitialization</td>
+<td class="FileOfCaller">PostProcessorRegistrationDelegate.java</td>
+<td class="LineOfCaller">376</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:21,493</td>
+<td class="Message">UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used</td>
+<td class="MethodOfCaller">handleDeployment</td>
+<td class="FileOfCaller">Bootstrap.java</td>
+<td class="LineOfCaller">68</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,517</td>
+<td class="Message">Initializing Spring embedded WebApplicationContext</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,517</td>
+<td class="Message">Root WebApplicationContext: initialization completed in 2803 ms</td>
+<td class="MethodOfCaller">prepareWebApplicationContext</td>
+<td class="FileOfCaller">ServletWebServerApplicationContext.java</td>
+<td class="LineOfCaller">292</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,635</td>
+<td class="Message">mysql - Starting...</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">80</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,786</td>
+<td class="Message">mysql - Start completed.</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">82</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,788</td>
+<td class="Message">dynamic-datasource - add a datasource named [mysql] success</td>
+<td class="MethodOfCaller">addDataSource</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:21,788</td>
+<td class="Message">dynamic-datasource initial loaded [1] datasource,primary datasource named [mysql]</td>
+<td class="MethodOfCaller">afterPropertiesSet</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">241</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:22,756</td>
+<td class="Message">[Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].</td>
+<td class="MethodOfCaller">addInterceptors</td>
+<td class="FileOfCaller">SentinelWebMvcConfigurer.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:23,340</td>
+<td class="Message">mybatis plus join properties config complete</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:23,393</td>
+<td class="Message">mybatis plus join SqlInjector init</td>
+<td class="MethodOfCaller">info</td>
+<td class="FileOfCaller">MybatisPlusJoinAutoConfiguration.java</td>
+<td class="LineOfCaller">139</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:24,878</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyChannelFactory + InProcessChannelFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcChannelFactory</td>
+<td class="FileOfCaller">GrpcClientAutoConfiguration.java</td>
+<td class="LineOfCaller">158</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:27,064</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@46baac0d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@493489dd, org.springframework.security.oauth2.server.authorization.config.annotation.web.configurers.AuthorizationServerContextFilter@4a778943, org.springframework.security.web.context.SecurityContextPersistenceFilter@b0e6d4e, org.springframework.security.web.header.HeaderWriterFilter@689fcf08, org.springframework.security.web.authentication.logout.LogoutFilter@44103266, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationServerMetadataEndpointFilter@69efdfd9, org.springframework.security.oauth2.server.authorization.web.OAuth2AuthorizationEndpointFilter@682482ee, org.springframework.security.oauth2.server.authorization.web.OAuth2ClientAuthenticationFilter@1fa77770, com.szts.thermal.auth.support.filter.PasswordDecoderFilter@6c421123, com.szts.thermal.auth.support.filter.ValidateCodeFilter@425b5fe2, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@53202b06, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7a3f3bc4, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@427c2c96, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3358805a, org.springframework.security.web.session.SessionManagementFilter@6fc03cf6, org.springframework.security.web.access.ExceptionTranslationFilter@44bd7f24, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenEndpointFilter@67b2c8bb, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenIntrospectionEndpointFilter@623a891d, org.springframework.security.oauth2.server.authorization.web.OAuth2TokenRevocationEndpointFilter@41d8ac75, org.springframework.security.web.access.intercept.AuthorizationFilter@6c120b00]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:27,111</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5935eb9c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@fc6cac6, org.springframework.security.web.context.SecurityContextPersistenceFilter@5345552f, org.springframework.security.web.header.HeaderWriterFilter@237824b0, org.springframework.security.web.authentication.logout.LogoutFilter@5b11d0d8, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@793248d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@55ba4bff, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3705a85c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@538d2308, org.springframework.security.web.session.SessionManagementFilter@52a8f789, org.springframework.security.web.access.ExceptionTranslationFilter@3857c5d5, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@160d68b8]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:27,120</td>
+<td class="Message">Will secure Or [Ant [pattern=&#39;/actuator/**&#39;], Ant [pattern=&#39;/code/image&#39;], Ant [pattern=&#39;/css/**&#39;], Ant [pattern=&#39;/error&#39;]] with [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7f97e963, org.springframework.security.web.header.HeaderWriterFilter@3f2feab7, org.springframework.security.web.csrf.CsrfFilter@50b78155, org.springframework.security.web.authentication.logout.LogoutFilter@6d7d0946, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@8b71052, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7a25f8ee, org.springframework.security.web.access.ExceptionTranslationFilter@6894436e, org.springframework.security.web.access.intercept.AuthorizationFilter@1dc28c66]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:27,133</td>
+<td class="Message">Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4446a191, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2ef812b, org.springframework.security.web.context.SecurityContextPersistenceFilter@48e3017a, org.springframework.security.web.header.HeaderWriterFilter@5d50e7f6, org.springframework.security.web.authentication.logout.LogoutFilter@49bf5ec8, org.springframework.security.oauth2.server.resource.web.BearerTokenAuthenticationFilter@4981b83, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4a937d43, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@10264cb0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5e0602ff, org.springframework.security.web.session.SessionManagementFilter@54fbaa65, org.springframework.security.web.access.ExceptionTranslationFilter@7acf07b2, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5e405eaf]</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">DefaultSecurityFilterChain.java</td>
+<td class="LineOfCaller">55</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:27,169</td>
+<td class="Message">WebSocketConfiguration registerWebSocketHandlers</td>
+<td class="MethodOfCaller">registerWebSocketHandlers</td>
+<td class="FileOfCaller">WebSocketConfiguration.java</td>
+<td class="LineOfCaller">28</td>
+</tr>
+
+<tr class="warn even">
+<td class="Level">WARN</td>
+<td class="Date">2025-06-24 18:50:28,432</td>
+<td class="Message">阿里云短信通道未配置,短信发送暂不可用</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">SmsClient.java</td>
+<td class="LineOfCaller">49</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:28,451</td>
+<td class="Message">Detected grpc-netty-shaded: Creating ShadedNettyGrpcServerFactory</td>
+<td class="MethodOfCaller">shadedNettyGrpcServerFactory</td>
+<td class="FileOfCaller">GrpcServerFactoryAutoConfiguration.java</td>
+<td class="LineOfCaller">74</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,076</td>
+<td class="Message">Exposing 1 endpoint(s) beneath base path &#39;/actuator&#39;</td>
+<td class="MethodOfCaller">&lt;init&gt;</td>
+<td class="FileOfCaller">EndpointLinksResolver.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,347</td>
+<td class="Message">starting server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">120</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,355</td>
+<td class="Message">XNIO version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Xnio.java</td>
+<td class="LineOfCaller">95</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,363</td>
+<td class="Message">XNIO NIO Implementation Version 3.8.7.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">NioXnio.java</td>
+<td class="LineOfCaller">58</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,394</td>
+<td class="Message">JBoss Threads version 3.1.0.Final</td>
+<td class="MethodOfCaller">&lt;clinit&gt;</td>
+<td class="FileOfCaller">Version.java</td>
+<td class="LineOfCaller">52</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,452</td>
+<td class="Message">Undertow started on port(s) 9099 (http) with context path &#39;/admin&#39;</td>
+<td class="MethodOfCaller">start</td>
+<td class="FileOfCaller">UndertowWebServer.java</td>
+<td class="LineOfCaller">119</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,453</td>
+<td class="Message">Refreshing cached encryptable property sources on ServletWebServerInitializedEvent</td>
+<td class="MethodOfCaller">onApplicationEvent</td>
+<td class="FileOfCaller">RefreshScopeRefreshedEventListener.java</td>
+<td class="LineOfCaller">70</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source systemProperties refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source systemEnvironment refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source random refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source cachedrandom refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source springCloudClientHostInfo refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application-dev.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source Config resource &#39;class path resource [application.yml]&#39; via location &#39;optional:classpath:/&#39; refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Property Source openapi-config.yaml refreshed</td>
+<td class="MethodOfCaller">refresh</td>
+<td class="FileOfCaller">CachingDelegateEncryptablePropertySource.java</td>
+<td class="LineOfCaller">92</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,455</td>
+<td class="Message">Skipping PropertySource configurationProperties [class org.springframework.boot.context.properties.source.ConfigurationPropertySourcesPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,456</td>
+<td class="Message">Skipping PropertySource servletConfigInitParams [class org.springframework.core.env.PropertySource$StubPropertySource</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">105</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,456</td>
+<td class="Message">Converting PropertySource servletContextInitParams [org.springframework.web.context.support.ServletContextPropertySource] to EncryptableEnumerablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,456</td>
+<td class="Message">Converting PropertySource Management Server [org.springframework.boot.actuate.autoconfigure.web.server.ManagementContextAutoConfiguration$SameManagementContextConfiguration$1] to EncryptablePropertySourceWrapper</td>
+<td class="MethodOfCaller">makeEncryptable</td>
+<td class="FileOfCaller">EncryptablePropertySourceConverter.java</td>
+<td class="LineOfCaller">110</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,692</td>
+<td class="Message">Registered gRPC service: grpc.health.v1.Health, bean: grpcHealthService, class: io.grpc.protobuf.services.HealthServiceImpl</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,692</td>
+<td class="Message">Registered gRPC service: grpc.reflection.v1alpha.ServerReflection, bean: protoReflectionService, class: io.grpc.protobuf.services.ProtoReflectionService</td>
+<td class="MethodOfCaller">configureServices</td>
+<td class="FileOfCaller">AbstractGrpcServerFactory.java</td>
+<td class="LineOfCaller">108</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,881</td>
+<td class="Message">gRPC Server started, listening on address: *, port: 9098</td>
+<td class="MethodOfCaller">createAndStartGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">116</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:29,898</td>
+<td class="Message">Started ThermalBootApplication in 13.113 seconds (JVM running for 14.144)</td>
+<td class="MethodOfCaller">logStarted</td>
+<td class="FileOfCaller">StartupInfoLogger.java</td>
+<td class="LineOfCaller">61</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:30,437</td>
+<td class="Message">Initializing Spring DispatcherServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:30,437</td>
+<td class="Message">Initializing Servlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">525</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 18:50:30,458</td>
+<td class="Message">Completed initialization in 20 ms</td>
+<td class="MethodOfCaller">initServletBean</td>
+<td class="FileOfCaller">FrameworkServlet.java</td>
+<td class="LineOfCaller">547</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:12,876</td>
+<td class="Message">Completed gRPC server shutdown</td>
+<td class="MethodOfCaller">stopAndReleaseGrpcServer</td>
+<td class="FileOfCaller">GrpcServerLifecycle.java</td>
+<td class="LineOfCaller">160</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:12,893</td>
+<td class="Message">stopping server: Undertow - 2.2.28.Final</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">Undertow.java</td>
+<td class="LineOfCaller">259</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:12,940</td>
+<td class="Message">Destroying Spring FrameworkServlet &#39;dispatcherServlet&#39;</td>
+<td class="MethodOfCaller">log</td>
+<td class="FileOfCaller">ServletContextImpl.java</td>
+<td class="LineOfCaller">389</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:12,966</td>
+<td class="Message">Thread pool shut down successfully.</td>
+<td class="MethodOfCaller">stop</td>
+<td class="FileOfCaller">FlinkProcessService.java</td>
+<td class="LineOfCaller">113</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:13,196</td>
+<td class="Message">dynamic-datasource start closing ....</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">215</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:13,207</td>
+<td class="Message">mysql - Shutdown initiated...</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">350</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:13,220</td>
+<td class="Message">mysql - Shutdown completed.</td>
+<td class="MethodOfCaller">close</td>
+<td class="FileOfCaller">HikariDataSource.java</td>
+<td class="LineOfCaller">352</td>
+</tr>
+
+<tr class="info odd">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:13,221</td>
+<td class="Message">dynamic-datasource close the datasource named [mysql] success,</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DefaultDataSourceDestroyer.java</td>
+<td class="LineOfCaller">98</td>
+</tr>
+
+<tr class="info even">
+<td class="Level">INFO</td>
+<td class="Date">2025-06-24 22:31:13,221</td>
+<td class="Message">dynamic-datasource all closed success,bye</td>
+<td class="MethodOfCaller">destroy</td>
+<td class="FileOfCaller">DynamicRoutingDataSource.java</td>
+<td class="LineOfCaller">219</td>
+</tr>
+</table>
+</body></html>

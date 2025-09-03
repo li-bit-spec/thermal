@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-auth/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-boot/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-boot/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-bom/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-bom/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-core/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-core/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-datasource/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-datasource/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-feign/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-feign/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-log/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-log/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-mybatis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-mybatis/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-oss/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-oss/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-security/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-security/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-swagger/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-swagger/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-xss/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-common/thermal-common-xss/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/resources" charset="UTF-8" />
+  </component>
+</project>

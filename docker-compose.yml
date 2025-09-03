@@ -1,0 +1,152 @@
+version: '3.8'
+
+networks:
+  thermal-network:
+    driver: bridge
+  nacos-network:
+    driver: bridge  
+volumes:
+  mysql-data:
+  redis-data:
+  influxdb-data:
+  rabbitmq-data:
+
+services:
+  # MySQL 数据库
+  thermal-data-processor-mysql:
+    image: mysql:8.0
+    container_name: thermal-data-processor-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: 123qwe!@#
+      MYSQL_DATABASE: thermal_data_processor
+      MYSQL_USER: thermal
+      MYSQL_PASSWORD: 123qwe!@#
+      TZ: Asia/Shanghai
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./docker/mysql/init:/docker-entrypoint-initdb.d
+      - ./docker/mysql/conf:/etc/mysql/conf.d
+    command: [
+      '--character-set-server=utf8mb4',
+      '--collation-server=utf8mb4_unicode_ci',
+      '--default-time-zone=+8:00'
+    ]
+    networks:
+      - thermal-network
+  # nacos
+  nacos:
+    image: nacos/nacos-server:v2.3.2
+    container_name: nacos-standalone
+    environment:
+      - MODE=standalone
+      - NACOS_AUTH_ENABLE=false
+      - JVM_XMS=256m
+      - JVM_XMX=512m
+    ports:
+      - "8848:8848"
+      - "9848:9848"
+      - "9849:9849"
+    networks:
+      - thermal-network
+  # Redis 缓存
+  thermal-data-processor-redis:
+    image: redis:7-alpine
+    container_name: thermal-data-processor-redis
+    restart: always
+    ports:
+      - "6378:6378"
+    volumes:
+      - redis-data:/data
+      - ./docker/redis/redis.conf:/etc/redis/redis.conf
+    command: redis-server /etc/redis/redis.conf --requirepass "123qwe!@#"
+    networks:
+      - thermal-network
+
+  # InfluxDB 时序数据库
+  thermal-data-processor-influxdb:
+    image: influxdb:2.7
+    container_name: thermal-data-processor-influxdb
+    restart: always
+    ports:
+      - "8086:8086"
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: 123qwe!@#
+      DOCKER_INFLUXDB_INIT_ORG: szts
+      DOCKER_INFLUXDB_INIT_BUCKET: model
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: z7zDoD6LrXJPGN5wGt3unVR82Ch8NI3-Pl1AyqEaYPRLdE65V-nvw_5vMportpNDqtYE96FQJPQZXETl0-VgQw==
+    volumes:
+      - influxdb-data:/var/lib/influxdb2
+    networks:
+      - thermal-network
+
+  # RabbitMQ 消息队列
+  thermal-data-processor-rabbitmq:
+    image: rabbitmq:3.12-management
+    container_name: thermal-data-processor-rabbitmq
+    restart: always
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: admin
+      RABBITMQ_DEFAULT_PASS: 123456
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    networks:
+      - thermal-network
+
+  # 后端服务
+  thermal-backend:
+    build:
+      context: ./thermal_data_processor_admin/thermal-boot
+      dockerfile: Dockerfile
+    container_name: thermal-backend
+    restart: always
+    ports:
+      - "4000:9099"
+      - "9098:9098"
+    environment:
+      SPRING_PROFILES_ACTIVE: docker
+      TZ: Asia/Shanghai
+    volumes:
+      - ./logs:/app/logs
+      - ./uploads:/app/upFiles
+    depends_on:
+      - thermal-data-processor-mysql
+      - thermal-data-processor-redis
+      - thermal-data-processor-influxdb
+      - thermal-data-processor-rabbitmq
+      - nacos
+    networks:
+      - thermal-network
+      - nacos-network
+    healthcheck:
+      test: ["CMD-SHELL", "nc -z localhost 9099 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # 前端服务
+  thermal-frontend:
+    build:
+      context: ./thermal_data_processor_web
+      dockerfile: docker/Dockerfile
+    container_name: thermal-frontend
+    restart: always
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./docker/nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./docker/nginx/conf.d:/etc/nginx/conf.d
+      - ./docker/ssl:/etc/nginx/ssl
+    depends_on:
+      - thermal-backend
+    networks:
+      - thermal-network 
+      - nacos-network

@@ -1,0 +1,12 @@
+OpenJDK 64-Bit Server VM (25.402-b06) for linux-amd64 JRE (1.8.0_402-b06), built on Jan 25 2024 15:59:05 by "mockbuild" with gcc 4.8.5 20150623 (Red Hat 4.8.5-44)
+Memory: 4k page, physical 16219972k(12871816k free), swap 4194304k(4194304k free)
+CommandLine flags: -XX:+CMSClassUnloadingEnabled -XX:CMSInitiatingOccupancyFraction=70 -XX:+CMSParallelRemarkEnabled -XX:GCLogFileSize=104857600 -XX:InitialHeapSize=268435456 -XX:MaxHeapSize=536870912 -XX:MaxNewSize=536870912 -XX:NewSize=536870912 -XX:NumberOfGCLogFiles=10 -XX:OldPLABSize=16 -XX:+PrintGC -XX:+PrintGCDateStamps -XX:+PrintGCDetails -XX:+PrintGCTimeStamps -XX:SoftRefLRUPolicyMSPerMB=0 -XX:SurvivorRatio=8 -XX:+UseCMSCompactAtFullCollection -XX:+UseCompressedClassPointers -XX:+UseCompressedOops -XX:+UseConcMarkSweepGC -XX:+UseGCLogFileRotation -XX:+UseParNewGC 
+2025-07-03T11:17:00.083+0800: 1.144: [GC (Allocation Failure) 2025-07-03T11:17:00.083+0800: 1.144: [ParNew: 209728K->4704K(235904K), 0.0237471 secs] 209728K->4704K(235968K), 0.0249794 secs] [Times: user=0.31 sys=0.15, real=0.03 secs] 
+Heap
+ par new generation   total 235904K, used 30544K [0x00000000e0000000, 0x00000000efff0000, 0x00000000ffff0000)
+  eden space 209728K,  12% used [0x00000000e0000000, 0x00000000e193c1b0, 0x00000000eccd0000)
+  from space 26176K,  17% used [0x00000000ee660000, 0x00000000eeaf80a8, 0x00000000efff0000)
+  to   space 26176K,   0% used [0x00000000eccd0000, 0x00000000eccd0000, 0x00000000ee660000)
+ concurrent mark-sweep generation total 64K, used 0K [0x00000000ffff0000, 0x0000000100000000, 0x0000000100000000)
+ Metaspace       used 14545K, capacity 15256K, committed 15488K, reserved 1062912K
+  class space    used 1665K, capacity 1808K, committed 1920K, reserved 1048576K

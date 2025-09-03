@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="thermal-boot" />
+        <module name="thermal-common-datasource" />
+        <module name="thermal-common-swagger" />
+        <module name="thermal-common-oss" />
+        <module name="thermal-common-feign" />
+        <module name="thermal-common-mybatis" />
+        <module name="thermal-common-xss" />
+        <module name="thermal-upms-biz" />
+        <module name="thermal-common-core" />
+        <module name="thermal-auth" />
+        <module name="thermal-upms-api" />
+        <module name="thermal-common-security" />
+        <module name="thermal-common-log" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

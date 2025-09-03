@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket压测报告</title>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eee;
+        }
+        .header h1 {
+            color: #333;
+            margin: 0;
+        }
+        .timestamp {
+            color: #666;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 6px;
+        }
+        .section h2 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .metric-card {
+            background-color: white;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .metric-title {
+            font-weight: bold;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .metric-value {
+            font-size: 1.5em;
+            color: #2c3e50;
+        }
+        .metric-unit {
+            font-size: 0.8em;
+            color: #666;
+        }
+        .chart-container {
+            margin-top: 20px;
+            height: 300px;
+        }
+        .success {
+            color: #27ae60;
+        }
+        .warning {
+            color: #f39c12;
+        }
+        .error {
+            color: #c0392b;
+        }
+        .log-container {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin-top: 20px;
+        }
+        .log-entry {
+            font-family: monospace;
+            margin: 5px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>WebSocket压测报告</h1>
+            <div class="timestamp">2025/7/10 15:11:41</div>
+        </div>
+
+        <div class="section">
+            <h2>测试配置</h2>
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <div class="metric-title">WebSocket服务地址</div>
+                    <div class="metric-value" style="color: #27ae60; font-size: 0.5em;">ws://localhost:4000/admin/ws/message</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">目标连接数</div>
+                    <div class="metric-value">100</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">测试持续时间</div>
+                    <div class="metric-value">60<span class="metric-unit">秒</span></div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">消息发送间隔</div>
+                    <div class="metric-value">1000<span class="metric-unit">ms</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>连接统计</h2>
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <div class="metric-title">成功连接数</div>
+                    <div class="metric-value success">100</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">失败连接数</div>
+                    <div class="metric-value {{failedConnectionsClass}}">0</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">连接成功率</div>
+                    <div class="metric-value">100.00%</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">平均连接时间</div>
+                    <div class="metric-value">6.55<span class="metric-unit">ms</span></div>
+                </div>
+            </div>
+            <div class="chart-container" id="connectionTimeChart"></div>
+        </div>
+
+        <div class="section">
+            <h2>消息统计</h2>
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <div class="metric-title">发送消息总数</div>
+                    <div class="metric-value">6470</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">接收消息总数</div>
+                    <div class="metric-value">6570</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">消息丢失率</div>
+                    <div class="metric-value {{messageLossRateClass}}">-1.55%</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">平均消息大小</div>
+                    <div class="metric-value">256<span class="metric-unit">bytes</span></div>
+                </div>
+            </div>
+            <div class="chart-container" id="messageThroughputChart"></div>
+        </div>
+
+        <div class="section">
+            <h2>性能指标</h2>
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <div class="metric-title">发送TPS</div>
+                    <div class="metric-value">107.83<span class="metric-unit">msg/s</span></div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">接收TPS</div>
+                    <div class="metric-value">109.50<span class="metric-unit">msg/s</span></div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">最大延迟</div>
+                    <div class="metric-value">0<span class="metric-unit">ms</span></div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-title">平均延迟</div>
+                    <div class="metric-value">0<span class="metric-unit">ms</span></div>
+                </div>
+            </div>
+            <div class="chart-container" id="latencyDistributionChart"></div>
+        </div>
+
+        <div class="section">
+            <h2>错误统计</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>错误类型</th>
+                        <th>发生次数</th>
+                        <th>占比</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>测试日志</h2>
+            <div class="log-container">
+                <div class="log-entry">[2025-07-10T07:10:29.764Z] 连接 0 建立成功，耗时 25ms</div>
+<div class="log-entry">[2025-07-10T07:10:29.766Z] 连接 0 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:29.880Z] 连接 1 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:29.881Z] 连接 1 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:29.990Z] 连接 2 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:29.991Z] 连接 2 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.102Z] 连接 3 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.102Z] 连接 3 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.224Z] 连接 4 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.225Z] 连接 4 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.342Z] 连接 5 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.343Z] 连接 5 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.453Z] 连接 6 建立成功，耗时 9ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.454Z] 连接 6 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.569Z] 连接 7 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.569Z] 连接 7 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.677Z] 连接 8 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.678Z] 连接 8 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.788Z] 连接 9 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.788Z] 连接 9 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:30.912Z] 连接 10 建立成功，耗时 15ms</div>
+<div class="log-entry">[2025-07-10T07:10:30.912Z] 连接 10 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.030Z] 连接 11 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.031Z] 连接 11 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.147Z] 连接 12 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.147Z] 连接 12 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.255Z] 连接 13 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.256Z] 连接 13 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.368Z] 连接 14 建立成功，耗时 8ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.368Z] 连接 14 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.477Z] 连接 15 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.478Z] 连接 15 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.586Z] 连接 16 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.587Z] 连接 16 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.705Z] 连接 17 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.706Z] 连接 17 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.825Z] 连接 18 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.826Z] 连接 18 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:31.943Z] 连接 19 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:31.944Z] 连接 19 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.059Z] 连接 20 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.060Z] 连接 20 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.168Z] 连接 21 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.168Z] 连接 21 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.283Z] 连接 22 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.283Z] 连接 22 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.400Z] 连接 23 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.401Z] 连接 23 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.513Z] 连接 24 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.514Z] 连接 24 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.626Z] 连接 25 建立成功，耗时 9ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.626Z] 连接 25 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.747Z] 连接 26 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.747Z] 连接 26 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.863Z] 连接 27 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.863Z] 连接 27 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:32.978Z] 连接 28 建立成功，耗时 13ms</div>
+<div class="log-entry">[2025-07-10T07:10:32.978Z] 连接 28 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.093Z] 连接 29 建立成功，耗时 8ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.094Z] 连接 29 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.210Z] 连接 30 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.211Z] 连接 30 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.325Z] 连接 31 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.326Z] 连接 31 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.446Z] 连接 32 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.447Z] 连接 32 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.555Z] 连接 33 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.555Z] 连接 33 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.668Z] 连接 34 建立成功，耗时 8ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.669Z] 连接 34 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.787Z] 连接 35 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.788Z] 连接 35 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:33.907Z] 连接 36 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:33.907Z] 连接 36 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.023Z] 连接 37 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.024Z] 连接 37 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.129Z] 连接 38 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.130Z] 连接 38 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.239Z] 连接 39 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.239Z] 连接 39 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.346Z] 连接 40 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.346Z] 连接 40 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.466Z] 连接 41 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.467Z] 连接 41 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.587Z] 连接 42 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.588Z] 连接 42 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.709Z] 连接 43 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.709Z] 连接 43 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.825Z] 连接 44 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.825Z] 连接 44 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:34.947Z] 连接 45 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:34.947Z] 连接 45 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.066Z] 连接 46 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.066Z] 连接 46 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.178Z] 连接 47 建立成功，耗时 11ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.179Z] 连接 47 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.290Z] 连接 48 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.291Z] 连接 48 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.406Z] 连接 49 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.406Z] 连接 49 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.516Z] 连接 50 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.517Z] 连接 50 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.623Z] 连接 51 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.623Z] 连接 51 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.733Z] 连接 52 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.733Z] 连接 52 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.850Z] 连接 53 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.850Z] 连接 53 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:35.956Z] 连接 54 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:35.956Z] 连接 54 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.067Z] 连接 55 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.067Z] 连接 55 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.176Z] 连接 56 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.177Z] 连接 56 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.291Z] 连接 57 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.291Z] 连接 57 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.401Z] 连接 58 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.401Z] 连接 58 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.519Z] 连接 59 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.519Z] 连接 59 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.632Z] 连接 60 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.632Z] 连接 60 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.747Z] 连接 61 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.748Z] 连接 61 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.867Z] 连接 62 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.867Z] 连接 62 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:36.980Z] 连接 63 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:36.981Z] 连接 63 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.087Z] 连接 64 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.087Z] 连接 64 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.207Z] 连接 65 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.207Z] 连接 65 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.318Z] 连接 66 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.318Z] 连接 66 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.434Z] 连接 67 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.435Z] 连接 67 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.548Z] 连接 68 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.549Z] 连接 68 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.668Z] 连接 69 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.669Z] 连接 69 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.787Z] 连接 70 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.787Z] 连接 70 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:37.908Z] 连接 71 建立成功，耗时 8ms</div>
+<div class="log-entry">[2025-07-10T07:10:37.908Z] 连接 71 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.021Z] 连接 72 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.022Z] 连接 72 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.132Z] 连接 73 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.133Z] 连接 73 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.252Z] 连接 74 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.252Z] 连接 74 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.363Z] 连接 75 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.363Z] 连接 75 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.483Z] 连接 76 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.484Z] 连接 76 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.603Z] 连接 77 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.603Z] 连接 77 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.725Z] 连接 78 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.725Z] 连接 78 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.840Z] 连接 79 建立成功，耗时 10ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.841Z] 连接 79 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:38.963Z] 连接 80 建立成功，耗时 11ms</div>
+<div class="log-entry">[2025-07-10T07:10:38.964Z] 连接 80 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.069Z] 连接 81 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.070Z] 连接 81 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.191Z] 连接 82 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.192Z] 连接 82 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.307Z] 连接 83 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.308Z] 连接 83 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.417Z] 连接 84 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.418Z] 连接 84 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.532Z] 连接 85 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.532Z] 连接 85 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.637Z] 连接 86 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.637Z] 连接 86 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.745Z] 连接 87 建立成功，耗时 4ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.746Z] 连接 87 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.851Z] 连接 88 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.851Z] 连接 88 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:39.964Z] 连接 89 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:39.964Z] 连接 89 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.075Z] 连接 90 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.075Z] 连接 90 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.185Z] 连接 91 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.186Z] 连接 91 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.306Z] 连接 92 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.306Z] 连接 92 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.420Z] 连接 93 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.420Z] 连接 93 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.526Z] 连接 94 建立成功，耗时 4ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.526Z] 连接 94 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.640Z] 连接 95 建立成功，耗时 4ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.641Z] 连接 95 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.760Z] 连接 96 建立成功，耗时 5ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.760Z] 连接 96 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.869Z] 连接 97 建立成功，耗时 6ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.869Z] 连接 97 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:40.975Z] 连接 98 建立成功，耗时 4ms</div>
+<div class="log-entry">[2025-07-10T07:10:40.976Z] 连接 98 发送订阅消息</div>
+<div class="log-entry">[2025-07-10T07:10:41.083Z] 连接 99 建立成功，耗时 7ms</div>
+<div class="log-entry">[2025-07-10T07:10:41.083Z] 连接 99 发送订阅消息</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 连接时间分布图
+        const connectionTimeChart = echarts.init(document.getElementById('connectionTimeChart'));
+        connectionTimeChart.setOption(JSON.parse(`{
+            "title": { "text": "连接时间分布" },
+            "tooltip": { "trigger": "axis" },
+            "xAxis": { "type": "category", "data": ["0-10ms","10-20ms","20-30ms"] },
+            "yAxis": { "type": "value" },
+            "series": [{
+                "data": [94,5,1],
+                "type": "bar",
+                "name": "连接数"
+            }]
+        }`));
+
+        // 消息吞吐量图
+        const messageThroughputChart = echarts.init(document.getElementById('messageThroughputChart'));
+        messageThroughputChart.setOption(JSON.parse(`{
+            "title": { "text": "消息吞吐量" },
+            "tooltip": { "trigger": "axis" },
+            "xAxis": { "type": "category", "data": ["0s","1s","2s","3s","4s","5s","6s","7s","8s","9s","10s","11s","12s","13s","14s","15s","16s","17s","18s","19s","20s","21s","22s","23s","24s","25s","26s","27s","28s","29s","30s","31s","32s","33s","34s","35s","36s","37s","38s","39s","40s","41s","42s","43s","44s","45s","46s","47s","48s","49s","50s","51s","52s","53s","54s","55s","56s","57s","58s","59s"] },
+            "yAxis": { "type": "value" },
+            "series": [{
+                "data": [0,9,18,26,35,44,52,58,70,79,87,94,100,100,100,100,100,100,100,100,98,100,100,100,100,100,91,100,100,100,100,100,100,100,100,100,100,100,93,100,100,100,96,100,100,100,100,100,100,100,100,88,100,100,100,100,100,100,99,100],
+                "type": "line",
+                "name": "发送TPS"
+            }, {
+                "data": [9,18,26,35,44,52,61,67,79,87,96,98,100,100,100,100,100,100,100,100,98,100,100,100,100,100,91,100,100,100,100,100,100,100,100,100,100,93,100,100,100,100,96,100,100,100,100,100,100,100,100,88,100,100,100,100,100,100,99,100],
+                "type": "line",
+                "name": "接收TPS"
+            }]
+        }`));
+
+        // 延迟分布图
+        const latencyDistributionChart = echarts.init(document.getElementById('latencyDistributionChart'));
+        latencyDistributionChart.setOption(JSON.parse(`{
+            "title": { "text": "延迟分布" },
+            "tooltip": { "trigger": "axis" },
+            "xAxis": { "type": "category", "data": [] },
+            "yAxis": { "type": "value" },
+            "series": [{
+                "data": [],
+                "type": "bar",
+                "name": "消息数"
+            }]
+        }`));
+
+        // 自适应布局
+        window.addEventListener('resize', function() {
+            connectionTimeChart.resize();
+            messageThroughputChart.resize();
+            latencyDistributionChart.resize();
+        });
+    </script>
+</body>
+</html> 

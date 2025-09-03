@@ -1,0 +1,595 @@
+2025-07-10 16:40:55.926 [lettuce-eventExecutorLoop-1-20] INFO  io.lettuce.core.protocol.ConnectionWatchdog:171 - Reconnecting, last destination was thermal-data-processor-redis/172.19.0.5:6379
+2025-07-10 16:40:55.937 [lettuce-nioEventLoop-4-5] WARN  io.lettuce.core.protocol.ConnectionWatchdog:151 - Cannot reconnect to [thermal-data-processor-redis:6379]: Connection refused: thermal-data-processor-redis/172.19.0.5:6379
+2025-07-10 16:40:57.199 [lettuce-nioEventLoop-4-7] INFO  io.lettuce.core.protocol.ReconnectionHandler:174 - Reconnected to thermal-data-processor-redis:6379
+2025-07-10 18:06:20.809 [XNIO-1 task-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b72e006c-cd8c-6f19-7f6b-31ed1db9d147
+2025-07-10 18:06:22.822 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b72e006c-cd8c-6f19-7f6b-31ed1db9d147, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:07:37.357 [XNIO-1 task-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8ffbe58c-781c-ca9c-da73-2ef4fbd38fab
+2025-07-10 18:07:39.377 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8ffbe58c-781c-ca9c-da73-2ef4fbd38fab, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:07:39.393 [XNIO-1 task-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 341bdefb-5dee-6fe8-5573-ddca6af7983c
+2025-07-10 18:07:39.393 [XNIO-1 task-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cc946ac7-7440-260d-2350-02134bbe10b0
+2025-07-10 18:07:39.394 [XNIO-1 task-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: dcce6e65-8b85-c16e-3532-d348dda41f40
+2025-07-10 18:07:39.394 [XNIO-1 task-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7b789e6d-3ad0-101c-154e-c8e3442207b0
+2025-07-10 18:07:39.395 [XNIO-1 task-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e78d0014-562b-34ce-75d6-e094e8dc212c
+2025-07-10 18:07:39.398 [XNIO-1 task-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c34316b5-b2e9-81f6-5cb5-4224765dd251
+2025-07-10 18:07:39.395 [XNIO-1 task-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7a1e4f19-81eb-0415-ff95-94f23585644c
+2025-07-10 18:07:39.399 [XNIO-1 task-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7b5eef56-9e47-3abe-6286-f1a56f290533
+2025-07-10 18:07:39.399 [XNIO-1 task-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 887cbe3d-b853-202d-7098-7a8cf16edc41
+2025-07-10 18:07:39.402 [XNIO-1 task-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 403aaa7b-6655-c7ef-e1cc-94ea0bb19427
+2025-07-10 18:08:09.407 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7a1e4f19-81eb-0415-ff95-94f23585644c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 403aaa7b-6655-c7ef-e1cc-94ea0bb19427, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7b5eef56-9e47-3abe-6286-f1a56f290533, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 887cbe3d-b853-202d-7098-7a8cf16edc41, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 341bdefb-5dee-6fe8-5573-ddca6af7983c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e78d0014-562b-34ce-75d6-e094e8dc212c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.408 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c34316b5-b2e9-81f6-5cb5-4224765dd251, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.407 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: dcce6e65-8b85-c16e-3532-d348dda41f40, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.410 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7b789e6d-3ad0-101c-154e-c8e3442207b0, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:09.420 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cc946ac7-7440-260d-2350-02134bbe10b0, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:50.693 [XNIO-1 task-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: eb509719-18c4-5426-e487-2bde38941936
+2025-07-10 18:08:52.702 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: eb509719-18c4-5426-e487-2bde38941936, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:08:52.742 [XNIO-1 task-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fc75810e-df5a-106b-5acc-27aea00d2440
+2025-07-10 18:08:52.746 [XNIO-1 task-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 09e8302b-5959-2c9d-94df-a3b139399f21
+2025-07-10 18:08:52.746 [XNIO-1 task-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: d2818aca-fb47-0070-6921-de17224b1203
+2025-07-10 18:08:52.746 [XNIO-1 task-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c3a227ce-4e74-b7da-b102-563f8b493ade
+2025-07-10 18:08:52.746 [XNIO-1 task-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6ae75345-1d64-d6ac-f20d-7bd3411a0e23
+2025-07-10 18:08:52.752 [XNIO-1 task-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 35e84386-1750-9c86-dcd8-0a9694697558
+2025-07-10 18:08:52.749 [XNIO-1 task-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5d7b960c-b75a-5079-b427-62718aab7226
+2025-07-10 18:08:52.742 [XNIO-1 task-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1c787f0a-eaf6-4aa2-a952-d412caaa378e
+2025-07-10 18:08:52.747 [XNIO-1 task-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 618a96ed-eaf0-e38d-7862-1faa4343bf12
+2025-07-10 18:08:52.752 [XNIO-1 task-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4583fef3-175d-7c37-580d-c07fc8aaa83a
+2025-07-10 18:08:52.752 [XNIO-1 task-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a680d39c-0beb-a82a-3023-803118667c6b
+2025-07-10 18:08:52.753 [XNIO-1 task-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 096a1ed3-29be-c0db-4497-a8e046d296cd
+2025-07-10 18:08:52.754 [XNIO-1 task-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: bd4656c8-2b06-f36f-87ab-9fb81f9df921
+2025-07-10 18:08:52.755 [XNIO-1 task-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1f7075e1-e2d5-d756-21bd-495b034cbfdd
+2025-07-10 18:08:52.760 [XNIO-1 task-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a96e72ea-ca4c-10cd-6e1e-e3a0a78f9e75
+2025-07-10 18:08:52.761 [XNIO-1 task-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 44ce5d41-ba05-64c3-c1dd-e7dc7751b16d
+2025-07-10 18:08:52.762 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: dd096bb9-55cd-9ef1-e6bc-ae86dcfa1667
+2025-07-10 18:08:52.764 [XNIO-1 task-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 943ee25c-d02d-35a3-86d2-011babd6977a
+2025-07-10 18:08:52.765 [XNIO-1 task-35] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 26b11b57-f072-d875-9817-ebf045cc5f56
+2025-07-10 18:08:52.766 [XNIO-1 task-36] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5ca5697b-4131-7251-3b12-cb4d57d1415a
+2025-07-10 18:08:52.767 [XNIO-1 task-44] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 01448461-c2b1-398c-23e7-2705eae3a220
+2025-07-10 18:08:52.756 [XNIO-1 task-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: daee7bf3-e072-b006-1b1c-b30f007189a1
+2025-07-10 18:08:52.757 [XNIO-1 task-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 49cc59e1-f4ce-c02b-e356-553a1caf57b7
+2025-07-10 18:08:52.757 [XNIO-1 task-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b66019d5-3d84-b2b6-52c0-903eaa839d5b
+2025-07-10 18:08:52.758 [XNIO-1 task-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a96e40bc-acb9-0f23-4d2c-224254fd69dd
+2025-07-10 18:08:52.758 [XNIO-1 task-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9a9e53a1-32c7-4297-cb45-128c010bdfbd
+2025-07-10 18:08:52.758 [XNIO-1 task-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 404f677d-9895-58dc-d4ef-3e6fd787a2c9
+2025-07-10 18:08:52.758 [XNIO-1 task-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 50672733-d3b5-15d3-c7f1-806209114f82
+2025-07-10 18:08:52.760 [XNIO-1 task-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ff2d8743-ff65-ea99-38d2-35fc018b7288
+2025-07-10 18:08:52.760 [XNIO-1 task-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a35fc1bc-d5bb-6068-1452-00385ccfc6ab
+2025-07-10 18:08:52.779 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 98b116a3-3610-b8e1-2449-cdf019df54f0
+2025-07-10 18:08:52.760 [XNIO-1 task-37] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cc149d20-7358-282f-a954-2a844222fd35
+2025-07-10 18:08:52.761 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b817d4e2-0d6f-5b09-5e70-73fe64320abf
+2025-07-10 18:08:52.780 [XNIO-1 task-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 739ef862-8127-358e-8895-76f3c601034f
+2025-07-10 18:08:52.781 [XNIO-1 task-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8eb74a5f-34e3-2f29-c0ab-5aeff936b3ab
+2025-07-10 18:08:52.761 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: f23499b9-8850-30d8-7b92-461c20ab06c8
+2025-07-10 18:08:52.761 [XNIO-1 task-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 46b07e79-721b-9432-dd68-adeb448eac26
+2025-07-10 18:08:52.762 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e1fcfac1-3833-caa4-c347-55377fc3157b
+2025-07-10 18:08:52.762 [XNIO-1 task-34] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b2b47dcf-f280-4358-4769-00b493583d08
+2025-07-10 18:08:52.762 [XNIO-1 task-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e28697b3-1432-d92f-909e-f1bfc5e922e6
+2025-07-10 18:08:52.762 [XNIO-1 task-38] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 30292239-8708-c3d5-7494-8111694df49d
+2025-07-10 18:08:52.763 [XNIO-1 task-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c3e16b95-136c-c9a7-60a0-f2cabd0407b8
+2025-07-10 18:08:52.785 [XNIO-1 task-50] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 267f6c8d-8136-7e73-0d5d-d7c30210cb61
+2025-07-10 18:08:52.761 [XNIO-1 task-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3eaf6503-cd1e-fea8-4ea3-df8741f53bcc
+2025-07-10 18:08:52.764 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fbc4b77e-be86-d6a1-d62d-0b63529db72f
+2025-07-10 18:08:52.764 [XNIO-1 task-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 71b338c5-95d4-91da-ec4b-00884e00cdd8
+2025-07-10 18:08:52.764 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2df1b9e8-c400-379a-461c-d2120196ce23
+2025-07-10 18:08:52.769 [XNIO-1 task-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 268982b5-38e7-9fb3-857e-9c87ed09cf1e
+2025-07-10 18:08:52.788 [XNIO-1 task-35] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0fdefab2-dadc-64cc-6e6e-1a619d0d5ab1
+2025-07-10 18:08:52.789 [XNIO-1 task-60] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 856cef9c-ca02-0585-fc2f-ca0f2bf05957
+2025-07-10 18:08:52.790 [XNIO-1 task-49] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6ebb0587-a985-976f-c4f2-4d91880845b9
+2025-07-10 18:08:52.778 [XNIO-1 task-42] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 579722df-a3e8-915e-e778-eb1bb31b2dba
+2025-07-10 18:08:52.778 [XNIO-1 task-43] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 99b7873d-1438-a744-085c-ef616efbe6f3
+2025-07-10 18:08:52.778 [XNIO-1 task-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: be046780-c03f-7cca-838c-65b982e5f329
+2025-07-10 18:08:52.777 [XNIO-1 task-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cf12e7a7-ad90-4df2-480c-54e287503d8a
+2025-07-10 18:08:52.777 [XNIO-1 task-45] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 49908ea2-18e2-d6fe-370e-7ad6590a5fb5
+2025-07-10 18:08:52.779 [XNIO-1 task-46] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1b8322de-86ab-e55e-d8f6-7e7ea73dfa1d
+2025-07-10 18:08:52.780 [XNIO-1 task-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 35392e3b-203a-1c71-18b1-aba0fe040728
+2025-07-10 18:08:52.780 [XNIO-1 task-40] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0e3f6f69-a7d8-883f-2297-6372c581a2c2
+2025-07-10 18:08:52.779 [XNIO-1 task-53] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6cf2fd95-7189-8111-0ef2-ddd251d55b7c
+2025-07-10 18:08:52.780 [XNIO-1 task-58] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 02afec87-9bdc-1145-ac95-d85d85a3a024
+2025-07-10 18:08:52.781 [XNIO-1 task-55] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b061359a-a848-a0b4-5308-2df818a5fa89
+2025-07-10 18:08:52.781 [XNIO-1 task-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a226d479-8ad9-6da5-abf3-4382125e9309
+2025-07-10 18:08:52.781 [XNIO-1 task-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fbf5c73e-7e28-6362-5780-6cc9d439b6ce
+2025-07-10 18:08:52.782 [XNIO-1 task-56] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 28792422-72f1-5fd6-1895-62fc26bec801
+2025-07-10 18:08:52.782 [XNIO-1 task-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: aa409d4f-5eec-99ec-22d0-5e984469a1f2
+2025-07-10 18:08:52.782 [XNIO-1 task-39] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ca1ad3c6-90ed-72d0-04d7-7e9b1cec317a
+2025-07-10 18:08:52.782 [XNIO-1 task-36] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9c1057c6-3a83-f7e8-f449-48e41b103812
+2025-07-10 18:08:52.782 [XNIO-1 task-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b86ccddc-6ec5-fb79-7f59-9cc78c1eabe6
+2025-07-10 18:08:52.782 [XNIO-1 task-41] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a3a23913-ed8b-cd20-bd35-356697941f47
+2025-07-10 18:08:52.782 [XNIO-1 task-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fdcf2fa7-bb7f-9ffc-6510-675a2c9cb17d
+2025-07-10 18:08:52.782 [XNIO-1 task-52] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 078db404-3f0c-5164-238b-ed78ecf2db7b
+2025-07-10 18:08:52.783 [XNIO-1 task-44] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: eaf3fd6f-ad22-99c0-8708-74152047be39
+2025-07-10 18:08:52.959 [XNIO-1 task-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 423891bc-46b7-4ab3-e439-8b7ddb89b466
+2025-07-10 18:08:52.959 [XNIO-1 task-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1f967e2d-6fa8-8cd4-9e35-2e197b71ea8b
+2025-07-10 18:08:52.959 [XNIO-1 task-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e1be65fb-a00f-908f-b327-5fffad2ae496
+2025-07-10 18:08:52.783 [XNIO-1 task-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6f38e7d8-66c5-4bf5-3686-ebcad58c6b73
+2025-07-10 18:08:52.787 [XNIO-1 task-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9f3a9126-cd58-4bf5-d31c-a3412a134e58
+2025-07-10 18:08:52.787 [XNIO-1 task-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 005ea20e-9b43-1855-8fc2-1b96333a129d
+2025-07-10 18:08:52.788 [XNIO-1 task-48] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e223310f-5528-ec84-19c3-89073289644c
+2025-07-10 18:08:52.788 [XNIO-1 task-47] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 583eea2b-720b-209f-2269-25448940288e
+2025-07-10 18:08:52.789 [XNIO-1 task-51] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 40bcdeec-8c90-2a21-1b9c-9b4e320876dd
+2025-07-10 18:08:52.789 [XNIO-1 task-59] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8a5d9350-d2c1-52c7-744e-6cb6550be61a
+2025-07-10 18:08:52.790 [XNIO-1 task-57] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4dcba107-2cd7-9bc7-de87-910874c50238
+2025-07-10 18:08:52.793 [XNIO-1 task-54] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 020031df-8652-9de4-e98f-55aa34287d97
+2025-07-10 18:08:52.951 [XNIO-1 task-50] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b13b517f-c57d-d37c-06cc-b74b6ed16231
+2025-07-10 18:08:52.951 [XNIO-1 task-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 181fec9f-f885-e5a9-2ea5-a7869f6b382c
+2025-07-10 18:08:52.952 [XNIO-1 task-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0f6de767-e948-ca53-4de9-b25b88d783a4
+2025-07-10 18:08:52.958 [XNIO-1 task-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e0431bfd-f2db-0815-b119-4f004e1e7012
+2025-07-10 18:08:52.959 [XNIO-1 task-37] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 220d6562-609a-bf21-116f-63bd3accb9f4
+2025-07-10 18:08:52.959 [XNIO-1 task-38] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4f401b71-a051-0623-33bc-45a3fc6e7550
+2025-07-10 18:08:52.959 [XNIO-1 task-34] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0f308631-1883-2b5e-40ee-31563fad315c
+2025-07-10 18:08:52.959 [XNIO-1 task-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 14ad4c74-a15f-32a2-1ca1-d8905fa7b9b7
+2025-07-10 18:08:52.959 [XNIO-1 task-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ff07ec85-d3ee-5af9-e18a-06a067d2446f
+2025-07-10 18:08:52.959 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8147fe1f-ad68-87a5-db7f-f96d5f141da4
+2025-07-10 18:08:52.959 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0cef1811-12e7-eca0-1807-d55c396db016
+2025-07-10 18:08:52.959 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 458b72e9-992f-8959-d96c-3553a017c187
+2025-07-10 18:08:52.960 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4985c78d-0f52-7ac8-02fb-b2d7c0848c4b
+2025-07-10 18:08:52.961 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: bcef6400-63f8-fb84-0daf-399daa42df8f
+2025-07-10 18:08:52.961 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 23e7720d-e4a5-442d-59da-c7f79fd9ee08
+2025-07-10 18:09:52.355 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4583fef3-175d-7c37-580d-c07fc8aaa83a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 44ce5d41-ba05-64c3-c1dd-e7dc7751b16d, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.356 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 50672733-d3b5-15d3-c7f1-806209114f82, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fc75810e-df5a-106b-5acc-27aea00d2440, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: d2818aca-fb47-0070-6921-de17224b1203, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.356 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: eaf3fd6f-ad22-99c0-8708-74152047be39, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b817d4e2-0d6f-5b09-5e70-73fe64320abf, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e1fcfac1-3833-caa4-c347-55377fc3157b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 09e8302b-5959-2c9d-94df-a3b139399f21, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 096a1ed3-29be-c0db-4497-a8e046d296cd, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b86ccddc-6ec5-fb79-7f59-9cc78c1eabe6, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1f7075e1-e2d5-d756-21bd-495b034cbfdd, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b13b517f-c57d-d37c-06cc-b74b6ed16231, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 30292239-8708-c3d5-7494-8111694df49d, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: f23499b9-8850-30d8-7b92-461c20ab06c8, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 404f677d-9895-58dc-d4ef-3e6fd787a2c9, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 99b7873d-1438-a744-085c-ef616efbe6f3, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a96e72ea-ca4c-10cd-6e1e-e3a0a78f9e75, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: bd4656c8-2b06-f36f-87ab-9fb81f9df921, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1c787f0a-eaf6-4aa2-a952-d412caaa378e, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b66019d5-3d84-b2b6-52c0-903eaa839d5b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5d7b960c-b75a-5079-b427-62718aab7226, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9a9e53a1-32c7-4297-cb45-128c010bdfbd, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 46b07e79-721b-9432-dd68-adeb448eac26, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.355 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 618a96ed-eaf0-e38d-7862-1faa4343bf12, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.357 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 49cc59e1-f4ce-c02b-e356-553a1caf57b7, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.378 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e1be65fb-a00f-908f-b327-5fffad2ae496, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.356 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0e3f6f69-a7d8-883f-2297-6372c581a2c2, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.356 [XNIO-1 I/O-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1f967e2d-6fa8-8cd4-9e35-2e197b71ea8b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.356 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 739ef862-8127-358e-8895-76f3c601034f, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.361 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: dd096bb9-55cd-9ef1-e6bc-ae86dcfa1667, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.361 [XNIO-1 I/O-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 220d6562-609a-bf21-116f-63bd3accb9f4, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.363 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b2b47dcf-f280-4358-4769-00b493583d08, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.365 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 35e84386-1750-9c86-dcd8-0a9694697558, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.368 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4985c78d-0f52-7ac8-02fb-b2d7c0848c4b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.368 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8a5d9350-d2c1-52c7-744e-6cb6550be61a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.371 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 40bcdeec-8c90-2a21-1b9c-9b4e320876dd, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.372 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 181fec9f-f885-e5a9-2ea5-a7869f6b382c, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.372 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: daee7bf3-e072-b006-1b1c-b30f007189a1, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.373 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fdcf2fa7-bb7f-9ffc-6510-675a2c9cb17d, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.373 [XNIO-1 I/O-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 02afec87-9bdc-1145-ac95-d85d85a3a024, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.374 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0f6de767-e948-ca53-4de9-b25b88d783a4, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.375 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 71b338c5-95d4-91da-ec4b-00884e00cdd8, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.375 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8147fe1f-ad68-87a5-db7f-f96d5f141da4, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.375 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a3a23913-ed8b-cd20-bd35-356697941f47, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.376 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ff2d8743-ff65-ea99-38d2-35fc018b7288, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.376 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a96e40bc-acb9-0f23-4d2c-224254fd69dd, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.377 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1b8322de-86ab-e55e-d8f6-7e7ea73dfa1d, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.377 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 26b11b57-f072-d875-9817-ebf045cc5f56, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.378 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e0431bfd-f2db-0815-b119-4f004e1e7012, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.379 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cf12e7a7-ad90-4df2-480c-54e287503d8a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.379 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9f3a9126-cd58-4bf5-d31c-a3412a134e58, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.380 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ff07ec85-d3ee-5af9-e18a-06a067d2446f, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.380 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6f38e7d8-66c5-4bf5-3686-ebcad58c6b73, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.380 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0f308631-1883-2b5e-40ee-31563fad315c, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.383 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ca1ad3c6-90ed-72d0-04d7-7e9b1cec317a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.384 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0cef1811-12e7-eca0-1807-d55c396db016, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.384 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 267f6c8d-8136-7e73-0d5d-d7c30210cb61, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.385 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 943ee25c-d02d-35a3-86d2-011babd6977a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.385 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 14ad4c74-a15f-32a2-1ca1-d8905fa7b9b7, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.386 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5ca5697b-4131-7251-3b12-cb4d57d1415a, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.388 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fbc4b77e-be86-d6a1-d62d-0b63529db72f, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.388 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 579722df-a3e8-915e-e778-eb1bb31b2dba, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.390 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 458b72e9-992f-8959-d96c-3553a017c187, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.392 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 28792422-72f1-5fd6-1895-62fc26bec801, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.393 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 01448461-c2b1-398c-23e7-2705eae3a220, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.394 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0fdefab2-dadc-64cc-6e6e-1a619d0d5ab1, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.394 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e28697b3-1432-d92f-909e-f1bfc5e922e6, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.395 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4f401b71-a051-0623-33bc-45a3fc6e7550, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.395 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2df1b9e8-c400-379a-461c-d2120196ce23, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.396 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c3a227ce-4e74-b7da-b102-563f8b493ade, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.396 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6ae75345-1d64-d6ac-f20d-7bd3411a0e23, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.397 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6cf2fd95-7189-8111-0ef2-ddd251d55b7c, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.398 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: be046780-c03f-7cca-838c-65b982e5f329, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.399 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9c1057c6-3a83-f7e8-f449-48e41b103812, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.400 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 49908ea2-18e2-d6fe-370e-7ad6590a5fb5, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.401 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 856cef9c-ca02-0585-fc2f-ca0f2bf05957, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.402 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 583eea2b-720b-209f-2269-25448940288e, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.403 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: bcef6400-63f8-fb84-0daf-399daa42df8f, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.404 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 268982b5-38e7-9fb3-857e-9c87ed09cf1e, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.405 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 020031df-8652-9de4-e98f-55aa34287d97, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.406 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b061359a-a848-a0b4-5308-2df818a5fa89, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.406 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a680d39c-0beb-a82a-3023-803118667c6b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.413 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cc149d20-7358-282f-a954-2a844222fd35, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.407 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 078db404-3f0c-5164-238b-ed78ecf2db7b, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.407 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e223310f-5528-ec84-19c3-89073289644c, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.409 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 98b116a3-3610-b8e1-2449-cdf019df54f0, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.410 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4dcba107-2cd7-9bc7-de87-910874c50238, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.411 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6ebb0587-a985-976f-c4f2-4d91880845b9, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.411 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 423891bc-46b7-4ab3-e439-8b7ddb89b466, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.412 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a226d479-8ad9-6da5-abf3-4382125e9309, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.419 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 005ea20e-9b43-1855-8fc2-1b96333a129d, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.414 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 23e7720d-e4a5-442d-59da-c7f79fd9ee08, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.416 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3eaf6503-cd1e-fea8-4ea3-df8741f53bcc, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.418 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 35392e3b-203a-1c71-18b1-aba0fe040728, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.418 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a35fc1bc-d5bb-6068-1452-00385ccfc6ab, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.421 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fbf5c73e-7e28-6362-5780-6cc9d439b6ce, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.423 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8eb74a5f-34e3-2f29-c0ab-5aeff936b3ab, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.424 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c3e16b95-136c-c9a7-60a0-f2cabd0407b8, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:09:52.425 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: aa409d4f-5eec-99ec-22d0-5e984469a1f2, 状态: CloseStatus[code=1006, reason=]
+2025-07-10 18:10:12.257 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3a396d1e-5bc3-e04a-e3f6-1f824f1199a7
+2025-07-10 18:10:12.374 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: eb02236c-f77b-6f01-15af-bef00879e2ab
+2025-07-10 18:10:12.496 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a7dbedaa-f53f-07da-6e6e-38a84a78e3fa
+2025-07-10 18:10:12.605 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8361c09e-8551-e1e9-9270-dc56889797c7
+2025-07-10 18:10:12.722 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b0fcd9b7-18af-4215-03d2-d5e00f183d6b
+2025-07-10 18:10:12.837 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ccdfa98f-23af-de53-90fa-c9a66d7f5c85
+2025-07-10 18:10:12.947 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7439718b-2214-e1b4-0abb-ce3710f5325a
+2025-07-10 18:10:13.056 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1d6bde2a-dfdc-b6ad-3e12-b83e2c56b2e4
+2025-07-10 18:10:13.165 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 245924d2-f354-5d42-1ecd-4866e2231477
+2025-07-10 18:10:13.272 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2228aeeb-8d29-733c-4176-d0409eaf2a95
+2025-07-10 18:10:13.380 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 85fbc06e-7186-bfd7-8d48-7459c0296eb0
+2025-07-10 18:10:13.488 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5b896263-447f-9f33-3119-08cf7e76793d
+2025-07-10 18:10:13.631 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7197f429-0649-0a29-d96c-37bd08ed8407
+2025-07-10 18:10:13.779 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9cb562bb-de07-e150-1d2c-0e48ec64abde
+2025-07-10 18:10:13.912 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 56c9c0f6-1d35-4786-39ab-f30abb35a893
+2025-07-10 18:10:14.034 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8c3e0e68-7ce1-0cc1-03f9-219eed0c835d
+2025-07-10 18:10:14.158 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b5f1bada-a857-0405-19a9-ceb701be881d
+2025-07-10 18:10:14.269 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2627c8ee-00e3-b058-598d-d96fe8703eba
+2025-07-10 18:10:14.390 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a42331ca-9dbe-5448-9512-2961a3d2eedc
+2025-07-10 18:10:14.499 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3a3aecb6-9270-40b6-8734-23c22a2c4785
+2025-07-10 18:10:14.608 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4d638ef1-7415-a66e-023d-2d418f83740d
+2025-07-10 18:10:14.717 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: edb0a85a-1c60-57b8-6ac2-0b1a632b8fad
+2025-07-10 18:10:14.841 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6d3498f6-ab51-fd84-6699-9fc858642541
+2025-07-10 18:10:14.961 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3529f6d1-ceed-c4ce-d3ad-133c27f59bdb
+2025-07-10 18:10:15.069 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: d5785fb5-426f-6c7f-fbf6-5af6b4dc2592
+2025-07-10 18:10:15.178 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5eec271f-9ac0-5011-06fb-1c066f82822a
+2025-07-10 18:10:15.286 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ed9efedd-403d-d31e-b095-22e8fc08c416
+2025-07-10 18:10:15.393 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8785ced9-b9fe-6bb3-3cf6-3bb015a75536
+2025-07-10 18:10:15.502 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2c207fa1-2c3a-3d5c-a808-b42baf2a9445
+2025-07-10 18:10:15.613 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 26a8e611-2472-4060-21be-f43f5b0ac925
+2025-07-10 18:10:15.722 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a14f804d-9480-6eea-b8e8-428aefa87a49
+2025-07-10 18:10:15.848 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 80668e8a-1bbd-cf46-569e-af2065af0a8b
+2025-07-10 18:10:15.977 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6d78794f-89c3-711e-ed56-c86302a1c59f
+2025-07-10 18:10:16.095 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 32b8ba38-a29e-1422-f039-6ea3ba0d15b6
+2025-07-10 18:10:16.203 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 474cb199-215b-3918-044f-d032d206b8bc
+2025-07-10 18:10:16.313 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ab50a747-ff46-5855-f785-0b9fc7b9fb58
+2025-07-10 18:10:16.422 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: f6a144cd-f460-a554-f1c9-ae7c6e5528dd
+2025-07-10 18:10:16.530 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: afc5faa1-3ebc-2d49-e893-90895c9df42c
+2025-07-10 18:10:16.638 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: db83d6dd-a0dc-80ea-59b0-464587cf149e
+2025-07-10 18:10:16.747 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: d505d923-ad4e-c591-342c-682a2dc01f9d
+2025-07-10 18:10:16.854 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 648ec31c-4600-4894-179d-cc18f44f4f6d
+2025-07-10 18:10:16.974 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0a1f5e27-601d-8a0b-bf38-7b7452a04f5a
+2025-07-10 18:10:17.088 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9a9ef2ba-0a75-c950-ba6f-2fe12eaaa268
+2025-07-10 18:10:17.199 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0d553b12-aeaa-3b07-61ff-7f2ec71a5421
+2025-07-10 18:10:17.309 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 94d09cd9-96b7-f4d4-05af-1008d49a13cb
+2025-07-10 18:10:17.418 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: f08770e8-b280-f5d2-682c-06cfede389eb
+2025-07-10 18:10:17.525 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 01cea633-9784-6741-6fbb-76d929481f9a
+2025-07-10 18:10:17.633 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9dea5bad-cbe5-d669-14ad-09590790b037
+2025-07-10 18:10:17.742 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a36c6542-3f55-8c8e-a1d1-a2b6915219df
+2025-07-10 18:10:17.850 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4f099a89-1ca1-3cd8-1a5a-1615be2b4917
+2025-07-10 18:10:17.957 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ce9ce781-c2eb-5bea-fadc-b46b18750b5b
+2025-07-10 18:10:18.070 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 15207041-0ccf-beee-2272-46ba9e64ff32
+2025-07-10 18:10:18.190 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: eda71f22-d9ef-13d3-0e1a-07e6eab5b84d
+2025-07-10 18:10:18.311 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 52c1ba84-c8c5-6432-49e4-a5f99641df06
+2025-07-10 18:10:18.421 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: febe8503-429b-7412-2389-6b9cdc26a69a
+2025-07-10 18:10:18.531 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3fcc9a06-bc09-c194-a06a-c4657c6b592d
+2025-07-10 18:10:18.640 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 11d90d57-3d76-57dd-b230-b535e2354b51
+2025-07-10 18:10:18.748 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 68b35a18-1e52-e762-ab74-805f870558ae
+2025-07-10 18:10:18.857 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cce18a9a-1024-b143-ec2f-375d978dcb5f
+2025-07-10 18:10:18.964 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2b1346b8-639d-6e06-e2e1-5408d315e6ed
+2025-07-10 18:10:19.071 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ea37d9f3-853f-50cd-33a1-2340b885dc01
+2025-07-10 18:10:19.181 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3c986da2-c855-f1a7-338c-b339e17d2b04
+2025-07-10 18:10:19.287 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b77b6a1e-6747-eb97-9c4c-f4e1a923b84f
+2025-07-10 18:10:19.396 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 243691f6-ca85-bd7e-7ea2-36281483bffe
+2025-07-10 18:10:19.503 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 96ad0c38-089b-4f8b-742a-4751eeaa3f2b
+2025-07-10 18:10:19.616 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: bdadaa73-ae1c-a79d-18d3-b2a834e793c9
+2025-07-10 18:10:19.736 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7b9c06bb-be86-c340-b8b5-d8c9b3bdafab
+2025-07-10 18:10:19.843 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b863d21e-fa42-2e59-4946-7404ef90fa43
+2025-07-10 18:10:19.952 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 72a4e3dc-6260-ed0a-9b0e-86fb450d8812
+2025-07-10 18:10:20.062 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 17877868-fabe-6bf7-ce68-30e953c48754
+2025-07-10 18:10:20.169 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 16bd885a-cfb3-d123-04ed-8001979a8846
+2025-07-10 18:10:20.278 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b3872c88-3c69-7536-5786-764856ebd2a4
+2025-07-10 18:10:20.387 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1ad86c73-697f-ba66-0d63-1f10be86e6cb
+2025-07-10 18:10:20.509 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b7dc6cd4-14b1-2c5a-0a34-a9e94eee570c
+2025-07-10 18:10:20.617 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c48f0e77-9380-1924-856f-f18275731a33
+2025-07-10 18:10:20.726 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 231b3951-1931-a9de-fe8a-ca08791cfb97
+2025-07-10 18:10:20.835 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6d2501d1-3790-b78d-6f60-06c09a73ea01
+2025-07-10 18:10:20.944 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4a5c608d-a653-b1a0-c132-a59b77a4f189
+2025-07-10 18:10:21.054 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 02d02af1-430f-c3f1-8105-8c58af8b912c
+2025-07-10 18:10:21.162 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 54f4c52b-5a07-f349-d33b-1cbeca9c10a4
+2025-07-10 18:10:21.271 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 865a0ec7-2663-8f7b-a6b2-31ea5ac2264f
+2025-07-10 18:10:21.392 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: bd781623-9883-ee12-29ca-ab555d9cc48c
+2025-07-10 18:10:21.499 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8e123ac8-5782-1779-7c12-f987e5c0a5f9
+2025-07-10 18:10:21.609 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: d416a7d3-081d-c578-ab8f-6433fae23325
+2025-07-10 18:10:21.718 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c30636a3-cf90-9534-d7c8-5edcbf033b8b
+2025-07-10 18:10:21.843 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3d3a7990-142a-5e59-b516-ecdad2114d35
+2025-07-10 18:10:21.977 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 64958bd1-898c-c149-3ce5-04caf89ab54b
+2025-07-10 18:10:22.094 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6f839c1d-6cf7-9304-9adc-4b9cfa73c4e8
+2025-07-10 18:10:22.202 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c14ac034-090a-89fe-6725-490bc97a40ac
+2025-07-10 18:10:22.307 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 370e69f3-82cc-5a35-1c3c-99dde8d64136
+2025-07-10 18:10:22.413 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c10f5ecb-d200-528f-c607-71340a5cc5da
+2025-07-10 18:10:22.518 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 34084ccb-0f00-1492-f627-c048faf24070
+2025-07-10 18:10:22.626 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5da86254-efa7-1a8f-fbad-5587ba2c9b1d
+2025-07-10 18:10:22.735 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 58972018-8c1c-7f47-52b5-fa10ef6366ed
+2025-07-10 18:10:22.844 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2282b068-6b62-0874-5d8f-b93a7c1062bf
+2025-07-10 18:10:22.951 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6d104f91-ba14-fb8d-5376-bfaa6b314bec
+2025-07-10 18:10:23.061 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b3d25a2b-d9bb-3729-78fb-b13214f12ead
+2025-07-10 18:10:23.187 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8e7d2ce5-1b88-096d-8da4-302078e70095
+2025-07-10 18:10:23.296 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4506e732-cc74-df06-886c-ceaaed9e684b
+2025-07-10 18:10:23.403 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a97454fc-7617-46dd-881b-56a3003fd040
+2025-07-10 18:15:23.516 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a7dbedaa-f53f-07da-6e6e-38a84a78e3fa, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7197f429-0649-0a29-d96c-37bd08ed8407, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a42331ca-9dbe-5448-9512-2961a3d2eedc, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8785ced9-b9fe-6bb3-3cf6-3bb015a75536, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9cb562bb-de07-e150-1d2c-0e48ec64abde, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.525 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 58972018-8c1c-7f47-52b5-fa10ef6366ed, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 32b8ba38-a29e-1422-f039-6ea3ba0d15b6, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5b896263-447f-9f33-3119-08cf7e76793d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1d6bde2a-dfdc-b6ad-3e12-b83e2c56b2e4, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2228aeeb-8d29-733c-4176-d0409eaf2a95, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7439718b-2214-e1b4-0abb-ce3710f5325a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3a396d1e-5bc3-e04a-e3f6-1f824f1199a7, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b0fcd9b7-18af-4215-03d2-d5e00f183d6b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.516 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8361c09e-8551-e1e9-9270-dc56889797c7, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 85fbc06e-7186-bfd7-8d48-7459c0296eb0, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.517 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 245924d2-f354-5d42-1ecd-4866e2231477, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7b9c06bb-be86-c340-b8b5-d8c9b3bdafab, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.521 [XNIO-1 I/O-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: bd781623-9883-ee12-29ca-ab555d9cc48c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.540 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 17877868-fabe-6bf7-ce68-30e953c48754, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: febe8503-429b-7412-2389-6b9cdc26a69a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.543 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6d104f91-ba14-fb8d-5376-bfaa6b314bec, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ea37d9f3-853f-50cd-33a1-2340b885dc01, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 474cb199-215b-3918-044f-d032d206b8bc, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.546 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ab50a747-ff46-5855-f785-0b9fc7b9fb58, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.519 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a36c6542-3f55-8c8e-a1d1-a2b6915219df, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 243691f6-ca85-bd7e-7ea2-36281483bffe, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.522 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: f08770e8-b280-f5d2-682c-06cfede389eb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9a9ef2ba-0a75-c950-ba6f-2fe12eaaa268, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 26a8e611-2472-4060-21be-f43f5b0ac925, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: d505d923-ad4e-c591-342c-682a2dc01f9d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.559 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a14f804d-9480-6eea-b8e8-428aefa87a49, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.522 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b3d25a2b-d9bb-3729-78fb-b13214f12ead, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0d553b12-aeaa-3b07-61ff-7f2ec71a5421, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: d5785fb5-426f-6c7f-fbf6-5af6b4dc2592, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ed9efedd-403d-d31e-b095-22e8fc08c416, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: edb0a85a-1c60-57b8-6ac2-0b1a632b8fad, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.520 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 02d02af1-430f-c3f1-8105-8c58af8b912c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.518 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b5f1bada-a857-0405-19a9-ceb701be881d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.526 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 16bd885a-cfb3-d123-04ed-8001979a8846, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.527 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 54f4c52b-5a07-f349-d33b-1cbeca9c10a4, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.564 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a97454fc-7617-46dd-881b-56a3003fd040, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.528 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3fcc9a06-bc09-c194-a06a-c4657c6b592d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.531 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3c986da2-c855-f1a7-338c-b339e17d2b04, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.531 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5eec271f-9ac0-5011-06fb-1c066f82822a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.533 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2c207fa1-2c3a-3d5c-a808-b42baf2a9445, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.534 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9dea5bad-cbe5-d669-14ad-09590790b037, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.535 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 11d90d57-3d76-57dd-b230-b535e2354b51, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.536 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3a3aecb6-9270-40b6-8734-23c22a2c4785, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.537 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3529f6d1-ceed-c4ce-d3ad-133c27f59bdb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.537 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4506e732-cc74-df06-886c-ceaaed9e684b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.568 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 96ad0c38-089b-4f8b-742a-4751eeaa3f2b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.544 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b863d21e-fa42-2e59-4946-7404ef90fa43, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.545 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c14ac034-090a-89fe-6725-490bc97a40ac, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.556 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4d638ef1-7415-a66e-023d-2d418f83740d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.556 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2b1346b8-639d-6e06-e2e1-5408d315e6ed, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.557 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ce9ce781-c2eb-5bea-fadc-b46b18750b5b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.558 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 370e69f3-82cc-5a35-1c3c-99dde8d64136, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.559 [XNIO-1 I/O-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5da86254-efa7-1a8f-fbad-5587ba2c9b1d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.560 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4a5c608d-a653-b1a0-c132-a59b77a4f189, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.561 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 94d09cd9-96b7-f4d4-05af-1008d49a13cb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.562 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8c3e0e68-7ce1-0cc1-03f9-219eed0c835d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.563 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8e123ac8-5782-1779-7c12-f987e5c0a5f9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.575 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: bdadaa73-ae1c-a79d-18d3-b2a834e793c9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.563 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8e7d2ce5-1b88-096d-8da4-302078e70095, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.565 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 80668e8a-1bbd-cf46-569e-af2065af0a8b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.566 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b7dc6cd4-14b1-2c5a-0a34-a9e94eee570c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.566 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1ad86c73-697f-ba66-0d63-1f10be86e6cb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.567 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 15207041-0ccf-beee-2272-46ba9e64ff32, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.567 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0a1f5e27-601d-8a0b-bf38-7b7452a04f5a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.569 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 64958bd1-898c-c149-3ce5-04caf89ab54b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.579 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2627c8ee-00e3-b058-598d-d96fe8703eba, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.569 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6d2501d1-3790-b78d-6f60-06c09a73ea01, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.570 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2282b068-6b62-0874-5d8f-b93a7c1062bf, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.580 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: eb02236c-f77b-6f01-15af-bef00879e2ab, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.570 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b3872c88-3c69-7536-5786-764856ebd2a4, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.571 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 231b3951-1931-a9de-fe8a-ca08791cfb97, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.572 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 34084ccb-0f00-1492-f627-c048faf24070, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.573 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: afc5faa1-3ebc-2d49-e893-90895c9df42c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.573 [XNIO-1 I/O-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c10f5ecb-d200-528f-c607-71340a5cc5da, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.574 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 68b35a18-1e52-e762-ab74-805f870558ae, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.575 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6d3498f6-ab51-fd84-6699-9fc858642541, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.576 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 865a0ec7-2663-8f7b-a6b2-31ea5ac2264f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.577 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: f6a144cd-f460-a554-f1c9-ae7c6e5528dd, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.578 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: db83d6dd-a0dc-80ea-59b0-464587cf149e, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.578 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 52c1ba84-c8c5-6432-49e4-a5f99641df06, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.579 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cce18a9a-1024-b143-ec2f-375d978dcb5f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.580 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 648ec31c-4600-4894-179d-cc18f44f4f6d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.580 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ccdfa98f-23af-de53-90fa-c9a66d7f5c85, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.581 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4f099a89-1ca1-3cd8-1a5a-1615be2b4917, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.583 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: d416a7d3-081d-c578-ab8f-6433fae23325, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.583 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3d3a7990-142a-5e59-b516-ecdad2114d35, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.584 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 72a4e3dc-6260-ed0a-9b0e-86fb450d8812, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.585 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c48f0e77-9380-1924-856f-f18275731a33, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.586 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b77b6a1e-6747-eb97-9c4c-f4e1a923b84f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.587 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 01cea633-9784-6741-6fbb-76d929481f9a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.589 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6d78794f-89c3-711e-ed56-c86302a1c59f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.590 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 56c9c0f6-1d35-4786-39ab-f30abb35a893, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.593 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c30636a3-cf90-9534-d7c8-5edcbf033b8b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.591 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: eda71f22-d9ef-13d3-0e1a-07e6eab5b84d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 18:15:23.594 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6f839c1d-6cf7-9304-9adc-4b9cfa73c4e8, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:26:47.845 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 227eddb6-609f-18e2-02aa-e7fd9681f86f
+2025-07-10 19:26:47.965 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 043ef7f4-57c9-437d-4023-ac1e5456f4fe
+2025-07-10 19:26:48.073 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 279f435e-b0cb-ddfd-0cbb-c08a40d8b0e2
+2025-07-10 19:26:48.184 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b54a5622-8c7e-026a-a80a-d14ba87954a3
+2025-07-10 19:26:48.292 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4530d944-5d44-1387-00a9-e3af428a0a3f
+2025-07-10 19:26:48.402 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 29fbe8e9-a976-ee6f-2292-5b47947b7e8a
+2025-07-10 19:26:48.512 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 030933ee-0e5b-aaed-ed11-64fc96879c94
+2025-07-10 19:26:48.620 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9eb5e34c-85e4-9bb5-0826-24b0949d63a4
+2025-07-10 19:26:48.729 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fa0f0de7-eac4-31dd-168b-71fe59b9eead
+2025-07-10 19:26:48.838 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a84c1b4a-bb92-b035-27e9-8a1f89089a45
+2025-07-10 19:26:48.946 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 58896dc6-1f07-65cf-71d3-e38b4e828a77
+2025-07-10 19:26:49.056 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b0b57e09-2a98-add9-3f8f-842f37d524b5
+2025-07-10 19:26:49.164 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5eb57319-5ff3-8c33-28d6-2afc5ccf6a9b
+2025-07-10 19:26:49.276 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 700fa1ef-761c-8bcb-8407-7852c5a4046b
+2025-07-10 19:26:49.384 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e2beeb85-5e34-c3ed-1c7d-4c8e0cb82d07
+2025-07-10 19:26:49.499 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 78f80d4d-842c-58a0-20f7-367840c9127a
+2025-07-10 19:26:49.618 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cef90119-55ea-6a81-5d53-da200cafa9bd
+2025-07-10 19:26:49.726 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ad35625a-029f-5052-ae03-9bda17fee8ad
+2025-07-10 19:26:49.835 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9f71af48-8257-7092-b3f7-0875ae42c806
+2025-07-10 19:26:49.944 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c4a86297-dc08-1b9d-c1ed-9153a0b0d77b
+2025-07-10 19:26:50.054 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e6c7b9a7-a69c-2189-185f-5371696dc8ca
+2025-07-10 19:26:50.163 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cb968b70-c8c1-2033-5b7b-a24d92d82c04
+2025-07-10 19:26:50.272 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: cb6260ad-8585-b20c-3ce7-533b57764aa8
+2025-07-10 19:26:50.380 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a13ed243-bcf8-316f-7632-34b789604d07
+2025-07-10 19:26:50.489 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 85eb103b-6a65-bdb8-0039-bd8bb661c71e
+2025-07-10 19:26:50.599 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 79bf927a-72d8-e799-7fe3-2360861e63e0
+2025-07-10 19:26:50.711 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e31cbdbb-a003-53ea-fbfa-9c5267f155f9
+2025-07-10 19:26:50.832 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5b4fe473-ebbb-7696-d503-6fd06c5ca14d
+2025-07-10 19:26:50.946 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c6e1abd1-fa97-6bc1-f853-529d7235dfff
+2025-07-10 19:26:51.068 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a3c1cd67-e972-e2ce-4fd8-fff584f0610c
+2025-07-10 19:26:51.300 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a4c3df88-4cd7-ca7b-763d-e2b280ac24d7
+2025-07-10 19:26:51.457 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 805d1441-7396-c683-b36f-e4fefae59c15
+2025-07-10 19:26:51.587 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 07a96ced-ef0f-a91e-27a6-93865ff439e2
+2025-07-10 19:26:51.707 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 76049fa8-55ed-2438-406d-7a545db57c95
+2025-07-10 19:26:51.829 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0ce456b6-4156-b3fc-7164-fdf3820a54ea
+2025-07-10 19:26:51.936 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: dda8a722-9de0-ebcd-25a3-59f3230d118f
+2025-07-10 19:26:52.043 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e590d56e-23c1-3406-f0f8-efb27f1c104c
+2025-07-10 19:26:52.156 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5f14352b-1f00-270c-077d-074b232a627b
+2025-07-10 19:26:52.274 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 57441229-79b6-7af9-f220-e5948fe8936b
+2025-07-10 19:26:52.382 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 7efe96b4-f296-0bb4-7f3a-bd6719c06619
+2025-07-10 19:26:52.496 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3d0ac04e-ad47-c679-f938-df6811ae293b
+2025-07-10 19:26:52.641 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0c73de47-f14f-53fe-9af9-ca6725729e12
+2025-07-10 19:26:52.756 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 03b42395-2d9e-5ccb-3d6f-e2d507ae39b2
+2025-07-10 19:26:52.865 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: b0888c4c-3bea-9656-5791-61254cdb520e
+2025-07-10 19:26:52.972 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 2b776773-e977-8873-28c6-7197973bc32c
+2025-07-10 19:26:53.081 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6867f1a9-b4fd-9a6e-2c3c-cd8cf626c14b
+2025-07-10 19:26:53.190 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ccdb53bb-d6b3-9e43-d8e6-b9ca8b5cb7cd
+2025-07-10 19:26:53.312 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 029ff509-82cf-c04f-8212-6b4e6e39aee1
+2025-07-10 19:26:53.420 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 0efbc71d-6dee-5766-a0c3-5366d2f9d628
+2025-07-10 19:26:53.544 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a1cd4782-9036-0de5-3455-e37a66682750
+2025-07-10 19:27:53.654 [XNIO-1 I/O-24] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a1cd4782-9036-0de5-3455-e37a66682750, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-23] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4530d944-5d44-1387-00a9-e3af428a0a3f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 57441229-79b6-7af9-f220-e5948fe8936b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e6c7b9a7-a69c-2189-185f-5371696dc8ca, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0efbc71d-6dee-5766-a0c3-5366d2f9d628, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-1] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 85eb103b-6a65-bdb8-0039-bd8bb661c71e, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 03b42395-2d9e-5ccb-3d6f-e2d507ae39b2, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 700fa1ef-761c-8bcb-8407-7852c5a4046b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.654 [XNIO-1 I/O-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a3c1cd67-e972-e2ce-4fd8-fff584f0610c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:53.664 [XNIO-1 I/O-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 79bf927a-72d8-e799-7fe3-2360861e63e0, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:27:54.707 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 814a51ac-14a0-c58a-c767-440dc2cfc971
+2025-07-10 19:27:54.707 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: af0d8b75-2c2e-11df-3e96-284e1488721f
+2025-07-10 19:27:54.707 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 870ac989-fd9f-f6aa-0e90-779470c37127
+2025-07-10 19:27:54.711 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 25e74e90-efc3-72e2-675c-4b2785ec6925
+2025-07-10 19:27:54.711 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: e9140eef-2964-d31a-4f98-179d7dde9786
+2025-07-10 19:27:54.711 [XNIO-1 task-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 627bedaf-f669-ddb1-424c-01b8aa667cb9
+2025-07-10 19:27:54.711 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 74909ec9-6959-e2c6-646b-5b9e8280d650
+2025-07-10 19:27:54.713 [XNIO-1 task-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 9f2aabce-799b-ed4e-b8c0-fcf0a60f6f48
+2025-07-10 19:27:54.716 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ef4c418b-5ccd-6263-0435-5eeb16a69931
+2025-07-10 19:27:54.716 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: f8058fa5-065d-5cc3-76d9-5c1a6c4815ad
+2025-07-10 19:28:53.668 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 76049fa8-55ed-2438-406d-7a545db57c95, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.669 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cb968b70-c8c1-2033-5b7b-a24d92d82c04, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.669 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 279f435e-b0cb-ddfd-0cbb-c08a40d8b0e2, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.668 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6867f1a9-b4fd-9a6e-2c3c-cd8cf626c14b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.668 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c4a86297-dc08-1b9d-c1ed-9153a0b0d77b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.668 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e31cbdbb-a003-53ea-fbfa-9c5267f155f9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.668 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3d0ac04e-ad47-c679-f938-df6811ae293b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.678 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9f71af48-8257-7092-b3f7-0875ae42c806, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:53.684 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e2beeb85-5e34-c3ed-1c7d-4c8e0cb82d07, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:28:54.688 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ced45b90-6ca1-b096-0a3a-c0fc5ae42071
+2025-07-10 19:28:54.688 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c745a608-8385-64d3-3333-e2ec5db3dc45
+2025-07-10 19:28:54.688 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: f6bda57b-176f-9c0f-5d98-ac0a80f2f806
+2025-07-10 19:28:54.688 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: fe1370d0-980e-1210-3c60-c7566ce8c9c9
+2025-07-10 19:28:54.690 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 29fc4507-6fe1-f49e-cf39-e631c74759b5
+2025-07-10 19:28:54.689 [XNIO-1 task-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 6df4eb1b-f43c-428c-ccf0-85ae7043c7ef
+2025-07-10 19:28:54.689 [XNIO-1 task-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 219fdf3c-0fa4-a4e7-080d-7ea2a2a73066
+2025-07-10 19:28:54.689 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 3cf8ccbe-f191-1a71-ccac-4629dda7649e
+2025-07-10 19:28:54.695 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: faf342a6-b967-8580-dddc-4ed374ff6fd9
+2025-07-10 19:29:53.715 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 870ac989-fd9f-f6aa-0e90-779470c37127, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 58896dc6-1f07-65cf-71d3-e38b4e828a77, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cef90119-55ea-6a81-5d53-da200cafa9bd, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 043ef7f4-57c9-437d-4023-ac1e5456f4fe, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a84c1b4a-bb92-b035-27e9-8a1f89089a45, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: cb6260ad-8585-b20c-3ce7-533b57764aa8, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 3cf8ccbe-f191-1a71-ccac-4629dda7649e, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:53.715 [XNIO-1 I/O-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c745a608-8385-64d3-3333-e2ec5db3dc45, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:29:54.733 [XNIO-1 task-29] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c07bf255-d544-8d8b-9466-86c561980f78
+2025-07-10 19:29:54.733 [XNIO-1 task-32] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 348e2dff-820a-5c8e-1a74-10d9c293c807
+2025-07-10 19:29:54.735 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 030a96f1-6b06-bdd7-e622-a09fd89072a6
+2025-07-10 19:29:54.734 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 74e93a21-499d-bd1f-190e-ed444a437e55
+2025-07-10 19:29:54.733 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: c3cf82a2-601a-34f6-6332-ba8b06a6c1a1
+2025-07-10 19:29:54.736 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: ed99cfff-c362-0996-a40c-1e100bc9312f
+2025-07-10 19:29:54.733 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 5bc20710-76df-f12d-b91e-96f0fadb0555
+2025-07-10 19:29:54.736 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 56c7c9c2-8e4f-838b-1d2c-c6550b51e4eb
+2025-07-10 19:30:53.669 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c6e1abd1-fa97-6bc1-f853-529d7235dfff, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:53.669 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 029ff509-82cf-c04f-8212-6b4e6e39aee1, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:53.669 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c3cf82a2-601a-34f6-6332-ba8b06a6c1a1, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:53.669 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 030a96f1-6b06-bdd7-e622-a09fd89072a6, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:53.669 [XNIO-1 I/O-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e9140eef-2964-d31a-4f98-179d7dde9786, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:53.674 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: af0d8b75-2c2e-11df-3e96-284e1488721f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:30:54.690 [XNIO-1 task-33] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 8284e0a9-168f-a496-a023-d9bd1126b9e4
+2025-07-10 19:30:54.691 [XNIO-1 task-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 4aa35de8-b119-00a5-00d8-8bd78655fca5
+2025-07-10 19:30:54.690 [XNIO-1 task-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: beb2edbf-63b0-fa1a-70e4-82cbd14ba21e
+2025-07-10 19:30:54.690 [XNIO-1 task-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: a51a137b-53b9-6ada-2292-710ef004161a
+2025-07-10 19:30:54.692 [XNIO-1 task-6] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 1b1c5053-bf02-2944-47b5-69cbbdb2e06d
+2025-07-10 19:30:54.692 [XNIO-1 task-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:51 - 新的WebSocket连接: 94234cf1-8742-38f5-b767-4a65e434fdcb
+2025-07-10 19:31:53.659 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5eb57319-5ff3-8c33-28d6-2afc5ccf6a9b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-11] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 7efe96b4-f296-0bb4-7f3a-bd6719c06619, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fa0f0de7-eac4-31dd-168b-71fe59b9eead, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.661 [XNIO-1 I/O-7] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 627bedaf-f669-ddb1-424c-01b8aa667cb9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 030933ee-0e5b-aaed-ed11-64fc96879c94, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.662 [XNIO-1 I/O-2] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ad35625a-029f-5052-ae03-9bda17fee8ad, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: f8058fa5-065d-5cc3-76d9-5c1a6c4815ad, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-19] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: dda8a722-9de0-ebcd-25a3-59f3230d118f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.662 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 94234cf1-8742-38f5-b767-4a65e434fdcb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 78f80d4d-842c-58a0-20f7-367840c9127a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.659 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b54a5622-8c7e-026a-a80a-d14ba87954a3, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-8] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0c73de47-f14f-53fe-9af9-ca6725729e12, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.672 [XNIO-1 I/O-18] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ed99cfff-c362-0996-a40c-1e100bc9312f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 227eddb6-609f-18e2-02aa-e7fd9681f86f, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-12] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b0b57e09-2a98-add9-3f8f-842f37d524b5, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 2b776773-e977-8873-28c6-7197973bc32c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.676 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 348e2dff-820a-5c8e-1a74-10d9c293c807, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9eb5e34c-85e4-9bb5-0826-24b0949d63a4, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.677 [XNIO-1 I/O-28] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a51a137b-53b9-6ada-2292-710ef004161a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a4c3df88-4cd7-ca7b-763d-e2b280ac24d7, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-30] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: b0888c4c-3bea-9656-5791-61254cdb520e, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ccdb53bb-d6b3-9e43-d8e6-b9ca8b5cb7cd, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.660 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 07a96ced-ef0f-a91e-27a6-93865ff439e2, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.659 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 29fbe8e9-a976-ee6f-2292-5b47947b7e8a, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.664 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: a13ed243-bcf8-316f-7632-34b789604d07, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.662 [XNIO-1 I/O-10] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 74e93a21-499d-bd1f-190e-ed444a437e55, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.662 [XNIO-1 I/O-13] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ced45b90-6ca1-b096-0a3a-c0fc5ae42071, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.666 [XNIO-1 I/O-14] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 219fdf3c-0fa4-a4e7-080d-7ea2a2a73066, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.661 [XNIO-1 I/O-27] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 6df4eb1b-f43c-428c-ccf0-85ae7043c7ef, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.661 [XNIO-1 I/O-22] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 25e74e90-efc3-72e2-675c-4b2785ec6925, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.661 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 9f2aabce-799b-ed4e-b8c0-fcf0a60f6f48, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.669 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: fe1370d0-980e-1210-3c60-c7566ce8c9c9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.670 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 74909ec9-6959-e2c6-646b-5b9e8280d650, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.672 [XNIO-1 I/O-5] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 56c7c9c2-8e4f-838b-1d2c-c6550b51e4eb, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.673 [XNIO-1 I/O-16] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: faf342a6-b967-8580-dddc-4ed374ff6fd9, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.678 [XNIO-1 I/O-31] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: e590d56e-23c1-3406-f0f8-efb27f1c104c, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.678 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5b4fe473-ebbb-7696-d503-6fd06c5ca14d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.680 [XNIO-1 I/O-9] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5f14352b-1f00-270c-077d-074b232a627b, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.682 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 814a51ac-14a0-c58a-c767-440dc2cfc971, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.683 [XNIO-1 I/O-25] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: f6bda57b-176f-9c0f-5d98-ac0a80f2f806, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.684 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 29fc4507-6fe1-f49e-cf39-e631c74759b5, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.685 [XNIO-1 I/O-20] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 0ce456b6-4156-b3fc-7164-fdf3820a54ea, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.690 [XNIO-1 I/O-4] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 4aa35de8-b119-00a5-00d8-8bd78655fca5, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.690 [XNIO-1 I/O-3] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 805d1441-7396-c683-b36f-e4fefae59c15, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.691 [XNIO-1 I/O-17] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: ef4c418b-5ccd-6263-0435-5eeb16a69931, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.693 [XNIO-1 I/O-26] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: beb2edbf-63b0-fa1a-70e4-82cbd14ba21e, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.694 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 1b1c5053-bf02-2944-47b5-69cbbdb2e06d, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.696 [XNIO-1 I/O-15] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: c07bf255-d544-8d8b-9466-86c561980f78, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.700 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 8284e0a9-168f-a496-a023-d9bd1126b9e4, 状态: CloseStatus[code=1000, reason=]
+2025-07-10 19:31:53.703 [XNIO-1 I/O-21] INFO  c.s.t.admin.graf.handle.DefaultWebSocketHandler:76 - WebSocket连接关闭: 5bc20710-76df-f12d-b91e-96f0fadb0555, 状态: CloseStatus[code=1000, reason=]

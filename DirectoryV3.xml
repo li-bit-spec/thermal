@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+ <trees>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/config" title="配置类"/>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/config/AuthorizationServerConfiguration.java"
+           title="OAuth2授权服务器配置"/>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/endpoint"
+           title="端点控制器"/>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support"
+           title="核心支持组件"/>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/base"
+           title="基础认证组件"/>
+     <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/core"
+           title="核心组件"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/filter"
+          title="过滤器"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/handler"
+          title="处理器"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/password"
+          title="密码认证模式"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/support/sms"
+          title="短信认证模式"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/java/com/szts/thermal/auth/config/WebSecurityConfiguration.java"
+          title="Web安全配置"/>
+    <tree path="/thermal_data_processor_admin/thermal-auth/src/main/resources/application.yml"
+          title="认证中心通过Nacos进行服务注册与发现"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api" title="对外接口层"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz" title="业务实现层"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/annotation"
+          title="API级注解"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign"
+          title="服务间调用接口" extension="" presentableText="" tooltipTitle="" icon="" textColor=""
+          backgroundColor=""/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/grpc"
+          title="gRPC自动生成的Java代码" extension="" presentableText="" tooltipTitle="" icon="" textColor="" backgroundColor=""/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/dto"
+          title="数据传输"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/entity"
+          title="实体对象"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/vo"
+          title="视图"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/enums"
+          title="业务枚举"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/controller"
+          title="REST API控制器"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/service"
+          title="业务接口与实现"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/util"
+          title="工具类"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/ws"
+          title="WebSocket服务，实时推送业务消息" extension="" presentableText="" tooltipTitle="" icon="" textColor=""
+          backgroundColor=""/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/scheduler"
+          title="定时任务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/mapper"
+          title="MyBatis-Plus Mapper"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/graf"
+          title="Grafana监控相关"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteDictService.java"
+          title="字典服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteClientDetailsService.java"
+          title="客户端信息服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteLogService.java"
+          title="日志服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteParamService.java"
+          title="参数服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteTokenService.java"
+          title="令牌服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/feign/RemoteUserService.java"
+          title="用户信息服务"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/grpc/MassDataServerGrpc.java"
+          title="主要gRPC服务类"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/grpc/MassDataServerOuterClass.java"
+          title="消息定义类"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/grpc/MassModels.java"
+          title="数据模型类"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/proto"
+          title="Protocol Buffer定义文件（序列化）"/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/proto/MassDataServer.proto"
+          title="海量数据服务Proto定义" extension="" presentableText="" tooltipTitle="" icon="" textColor=""
+          backgroundColor=""/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-api/src/main/java/com/szts/thermal/admin/api/proto/MassModels.proto"
+          title="主要消息类型" extension="" presentableText="" tooltipTitle="" icon="" textColor="" backgroundColor=""/>
+    <tree path="/thermal_data_processor_admin/thermal-upms/thermal-upms-biz/src/main/java/com/szts/thermal/admin/ws/ThermalDataRecordWebSocketHandler.java"
+          title="温度记录实时推送"/>
+    <tree path="/websocket-test/run-test.js" title="主入口文件" extension="" presentableText="" tooltipTitle="" icon=""
+          textColor="" backgroundColor=""/>
+   <tree path="/websocket-test/test-scenarios.js" title="包含测试场景配置"/>
+   <tree path="/websocket-test/test-runner.js" title="测试执行器"/>
+   <tree path="/websocket-test/ResourceMonitor.js" title="资源监控模块"/>
+   <tree path="/websocket-test/websocket-report-template.html" title="报告模板"/>
+</trees>

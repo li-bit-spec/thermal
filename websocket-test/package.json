@@ -1,0 +1,23 @@
+{
+  "name": "websocket-test",
+  "version": "1.0.0",
+  "description": "WebSocket压力测试工具",
+  "main": "run-test.js",
+  "scripts": {
+    "test": "node run-test.js",
+    "test:normal": "node run-test.js normalLoad",
+    "test:concurrency": "node run-test.js highConcurrency",
+    "test:frequency": "node run-test.js highFrequency",
+    "test:long": "node run-test.js longConnection",
+    "test:burst": "node run-test.js burstTraffic",
+    "test:reconnect": "node run-test.js reconnection",
+    "test:large": "node run-test.js largeMessage",
+    "test:mixed": "node run-test.js mixedLoad",
+    "test:all": "for %s in (normalLoad highConcurrency highFrequency longConnection burstTraffic reconnection largeMessage mixedLoad) do node run-test.js %s",
+    "test:single": "node run-test.js singleConnection"
+  },
+  "dependencies": {
+    "ws": "^8.16.0",
+    "chart.js": "^4.4.1"
+  }
+} 
